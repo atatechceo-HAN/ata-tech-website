@@ -118,7 +118,7 @@ var i18nData = window.i18nData = window.i18nData || {
         "btn_consult_mobile": "도입 상담 신청 (온라인 간편 문의)",
         "hero_badge": "🚀 라스트마일 _ 배송의 완전 자동화 실현",
         "hero_sub": "Always Transforming Automation",
-        "hero_title": "물류 자동화 솔루션 전문 기업,<br><span class=\"text-transparent bg-clip-text bg-gradient-to-r from-[#00A8CC] to-[#4db8ff] drop-shadow-md\">주식회사 에이티에이기술</span>",
+        "hero_title": "물류 자동화 설비·스마트 분류 전문 기업,<br><span class=\"text-transparent bg-clip-text bg-gradient-to-r from-[#00A8CC] to-[#4db8ff] drop-shadow-md\">주식회사 에이티에이기술 (ATA TECH)</span>",
         "hero_desc": "물류에 대한 고객 이상을 실현합니다.",
         "hero_btn_consult": "<i class=\"fa-solid fa-headset mr-1.5\"></i>도입 상담",
         "hero_btn_explore": "솔루션 살펴보기 <i class=\"fa-solid fa-arrow-right text-xs ml-1\"></i>",

@@ -37,8 +37,8 @@
 
         // [4분할 방향전환장치 - Hero]
         "pwd_hero_badge_pat": "<i class=\"fa-solid fa-award text-amber-400\"></i> 특허 등록 제 10-2956028 호 공식 인증 기술",
-        "pwd_hero_title": "4분할 독립 구동 팝업 휠 방향전환장치",
-        "pwd_hero_title_sub": "차세대 물류 자동화 설비 솔루션",
+        "pwd_hero_title": "특허 기반 4분할 독립 구동 팝업 휠 방향전환장치 (고속 정밀 분기기)",
+        "pwd_hero_title_sub": "4-Split Direction Converter · 다방향 물류 분기기",
         "pwd_hero_desc": "4개 휠의 <strong class=\"text-white font-semibold\">개별 독립 모터 제어 메커니즘</strong>을 채택하여 물류 컨베이어 라인의 속도 저하와 병목을 완벽히 해결합니다. 360도 전방향 가변 각도 분기, 충격 없는 저소음 고속 분류로 현장의 생산성을 극대화합니다.",
         "pwd_stat_1_val": "4,500<span class=\"text-sm text-slate-300 font-normal\"> pcs/h</span>",
         "pwd_stat_1_lbl": "초고속 처리 성능",
@@ -74,7 +74,7 @@
 
         // [4분할 방향전환장치 - 0.05초 정밀 제어 메커니즘]
         "pwd_mech_badge": "Core Mechanism",
-        "pwd_mech_heading": "0.05초의 정밀 제어, <br><span class=\"text-sky-600\">독립 구동 팝업 리프팅 기술</span>",
+        "pwd_mech_heading": "고속 다방향 화물 분류 원리, <br><span class=\"text-sky-600\">4분할 독립 구동 팝업 리프팅 기술</span>",
         "pwd_mech_desc": "화물이 센서를 통과하는 즉시 4개의 팝업 휠 모듈이 수직으로 상승(Pop-up)하며 목표 분기 라인의 접선 속도와 동기화됩니다. 화물의 밑면에 가해지는 충격을 완충 기구로 흡수하여 연약한 포장 화물이나 파손 위험품도 안전하게 이송합니다.",
         "pwd_mech_item_1_title": "4-Quadrant 모듈형 휠 유닛",
         "pwd_mech_item_1_desc": "마모가 발생한 특정 휠만 3분 내에 원터치로 교체 가능한 퀵 릴리즈 모듈 구조 설계.",
@@ -87,16 +87,16 @@
 
         // [4분할 방향전환장치 - 기술 사양 표]
         "pwd_spec_badge": "Technical Specification",
-        "pwd_spec_heading": "4분할 팝업 휠 방향전환장치 표준 사양",
+        "pwd_spec_heading": "이형 화물 대응력 및 처리량(BPH) 표준 사양",
         "pwd_spec_desc": "고객사의 현장 컨베이어 폭(Width), 이송 속도 및 화물 제원에 맞춰 주문 제작(Customizing) 가능합니다.",
         "pwd_spec_th_item": "구분 (Item)",
         "pwd_spec_th_spec": "기술 규격 (Standard Specification)",
         "pwd_spec_th_note": "특장점 및 비고",
         "pwd_spec_row1_item": "모델명",
-        "pwd_spec_row1_val": "ATA-PWD4-Series (4-Quadrant Pop-up Diverter)",
+        "pwd_spec_row1_val": "ATA-PWD4-Series (4-Split Direction Converter / 4분할 팝업 휠)",
         "pwd_spec_row1_note": "특허 등록 제 10-2956028 호",
-        "pwd_spec_row2_item": "처리 능력 (Throughput)",
-        "pwd_spec_row2_val": "시간당 3,600 ~ 4,500 pcs (화물 길이 400mm 기준)",
+        "pwd_spec_row2_item": "처리 능력 (Throughput / BPH)",
+        "pwd_spec_row2_val": "시간당 3,600 ~ 4,500 BPH (화물 길이 400mm 기준)",
         "pwd_spec_row2_note": "고속 풀필먼트 및 택배 허브 최적화",
         "pwd_spec_row3_item": "이송 속도 (Conveying Speed)",
         "pwd_spec_row3_val": "정격 1.5 ~ 2.5 m/s (인버터 가변 속도 제어 지원)",
@@ -119,7 +119,7 @@
 
         // [4분할 방향전환장치 - 적용 산업 분야]
         "pwd_app_badge": "Industry Fields",
-        "pwd_app_heading": "전국 주요 물류 거점 및 산업 현장 구축",
+        "pwd_app_heading": "기존 물류센터 컨베이어 라인 모듈형 연동 및 현장 구축",
         "pwd_app_desc": "고밀도 소팅과 신속한 화물 분기가 요구되는 첨단 스마트 물류 센터에서 탁월한 신뢰성을 검증받았습니다.",
         "pwd_app_1_title": "이커머스 풀필먼트 센터",
         "pwd_app_1_desc": "다품종 소량 상품 출하 라인에서 박스 크기와 중량 차이로 인한 정체 없이 초고속 분류를 지원합니다.",
@@ -146,8 +146,8 @@
         // [차량 탑재형 분류기 - Hero]
         "vms_hero_badge_kaia": "<i class=\"fa-solid fa-medal text-amber-400\"></i> 국토교통부 KAIA 국토교통 우수기술 선정",
         "vms_hero_badge_pat": "<i class=\"fa-solid fa-certificate\"></i> 특허 2건 등록 (제10-2317010호 / 제10-2782386호)",
-        "vms_hero_title": "운송 차량 탑재형 화물 분류 시스템",
-        "vms_hero_title_sub": "국토교통 우수기술 기반 상하차 자동화",
+        "vms_hero_title": "운송 차량 적재함 탑재형 화물 자동 분류 및 상하차 이송 시스템",
+        "vms_hero_title_sub": "KAIA 우수기술 인증 택배차량 적재함 자동화 · 스마트 카고 소터",
         "vms_hero_desc": "택배 및 물류 배송 차량 적재함 내부에 맞춤형 컨베이어를 모듈화 탑재하여, <strong class=\"text-white font-semibold\">운송 차량 내부 진입 없이 외부에서 원터치로 화물을 자동 분류·배출</strong>하는 혁신 물류 자동화 설비입니다.",
         "vms_stat_1_val": "50%<span class=\"text-sm text-slate-300 font-normal\"> 이상</span>",
         "vms_stat_1_lbl": "상하차 시간 단축",
@@ -173,7 +173,7 @@
 
         // [차량 탑재형 분류기 - 4단계 프로세스]
         "vms_step_badge": "Workflow & Process",
-        "vms_step_heading": "상차부터 배송지 하차까지 4단계 자동화",
+        "vms_step_heading": "택배 상하차 시간 단축 및 인건비 절감(ROI) 4단계 자동화",
         "vms_step_desc": "기존의 복잡하고 위험한 육체적 상하차 공정을 전기적 자동 이송 메커니즘으로 단순화했습니다.",
         "vms_step_1_title": "스마트 권역 상차",
         "vms_step_1_desc": "배송 순서와 하차 목적지에 맞춰 입구에서 컨베이어를 작동시키며 화물을 차례로 적재함 안쪽으로 자동 이송합니다.",
@@ -186,13 +186,13 @@
 
         // [차량 탑재형 분류기 - 기술 사양 표]
         "vms_spec_badge": "System Specifications",
-        "vms_spec_heading": "차량 탑재형 화물 분류 시스템 표준 사양",
+        "vms_spec_heading": "차량 탑재형 화물 자동 분류 시스템(스마트 카고 소터) 표준 사양",
         "vms_spec_desc": "1톤 택배 탑차부터 2.5톤/3.5톤 윙바디, 5톤 이상 대형 화물 차량까지 맞춤형 프레임으로 제작 가능합니다.",
         "vms_spec_th_item": "구분 (Item)",
         "vms_spec_th_spec": "표준 제원 (Standard Spec)",
         "vms_spec_th_note": "적용 및 특장점",
         "vms_spec_row1_item": "모델명",
-        "vms_spec_row1_val": "ATA-VMS-Series (Vehicle Mounted Sorter)",
+        "vms_spec_row1_val": "ATA-VMS-Series (Smart Cargo Sorter / 탑차 자동 분류기)",
         "vms_spec_row1_note": "KAIA 우수기술 인증 및 특허 2종 등록",
         "vms_spec_row2_item": "적용 대상 차량",
         "vms_spec_row2_val": "1톤 소형 내장/냉동 탑차, 2.5톤~3.5톤 윙바디, 5톤 화물 트럭",
@@ -215,7 +215,7 @@
 
         // [차량 탑재형 분류기 - 지식재산권 카드 3종]
         "vms_pat_badge": "Patents & Verification",
-        "vms_pat_heading": "기술 독점력과 정부 공인으로 입증된 신뢰성",
+        "vms_pat_heading": "KAIA 국토교통부 우수기술 인증 핵심 구조 및 지식재산권",
         "vms_pat_desc": "주식회사 에이티에이기술은 연구개발 중심 벤처기업으로서 지식재산권을 철저히 확보하고 있습니다.",
         "vms_pat_c1_tag": "Government Selected",
         "vms_pat_c1_title": "국토교통 우수기술 선정",
