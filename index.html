@@ -305,6 +305,8 @@
     <script src="admin_patent.js?v=20261114_01"></script>
     <!-- 한중합자법인(제조사) 관리자 모드 & 실시간 렌더링 엔진 (admin_china.js) -->
     <script src="admin_china.js?v=20261113_04"></script>
+    <!-- 인터랙티브 3D 글로벌 네트워크 지구본 엔진 (global_globe.js) -->
+    <script src="global_globe.js?v=20261206_01"></script>
     <!-- 상장/수료증 고화질 렌더링 엔진 (PDF.js) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <script>
@@ -2640,14 +2642,19 @@
 
 
 
-            <div
+            <div id="product-detail-hero-box"
                 class="aspect-[21/9] bg-white rounded-2xl flex items-center justify-center mb-12 shadow-md overflow-hidden relative group border border-slate-200">
 
                 <img id="product-detail-img" src="" onerror="this.onerror=null; this.src='Conveyors & ADD-Ons.jpg';"
                     class="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
                     alt="솔루션 상세 이미지">
 
-                <div
+                <video id="product-detail-hero-video" autoplay muted loop playsinline controls preload="metadata"
+                    class="hidden w-full h-full object-contain" style="background:#020617;">
+                    비디오 재생을 지원하지 않는 브라우저입니다.
+                </video>
+
+                <div id="product-detail-img-overlay"
                     class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60 pointer-events-none">
 
                 </div>
@@ -3228,19 +3235,34 @@
                     </div>
                 </div>
                 <div class="w-full lg:w-1/2 relative fade-in delay-100">
-                    <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-xl border border-slate-200 relative z-10 group cursor-pointer bg-slate-100"
-                        onclick="openImageModal('[ Insert Data ]/중국 지사_제조사/글로벌 네트워크/글로벌 네트워크.png', '한중 합자법인 (제조사) 글로벌 네트워크 맵')">
-                        <img src="[ Insert Data ]/중국 지사_제조사/글로벌 네트워크/글로벌 네트워크.png"
-                            onerror="this.onerror=null; this.src='assets/images/no-image.svg';"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                            alt="한중 합자법인 글로벌 네트워크 맵">
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-6">
-                            <span
-                                class="text-xs bg-accent text-white px-3 py-1.5 rounded-full font-bold shadow flex items-center gap-1.5"
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-xl border border-slate-200 relative z-10 group bg-slate-950"
+                        style="background-color:#020814;">
+                        <canvas id="ata-globe-intro" data-ata-globe="intro"
+                            class="w-full h-full block"
+                            aria-label="한중 합자법인 3D 글로벌 네트워크 지구본"></canvas>
+                        <!-- 상단 타이틀 오버레이 -->
+                        <div class="pointer-events-none absolute top-0 pt-4 sm:pt-5 px-5 text-center z-10"
+                            style="left:0; right:0; background:linear-gradient(to bottom, rgba(2,8,20,0.82), rgba(2,8,20,0));">
+                            <div class="text-sm sm:text-lg font-extrabold tracking-widest uppercase"
+                                style="color:#dbeafe; text-shadow:0 0 14px rgba(56,189,248,0.6);">
+                                GLOBAL NETWORK SERVICES
+                            </div>
+                            <div class="text-[11px] sm:text-xs font-medium mt-0.5" style="color:#93c5fd;">
+                                Connecting the World
+                            </div>
+                        </div>
+                        <!-- 우측 하단 3D 인터랙션 안내 배지 -->
+                        <div class="pointer-events-none absolute bottom-5 right-5 z-10 hidden sm:flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-1 rounded-full"
+                            style="background:rgba(2,8,20,0.68); color:#bae6fd; border:1px solid rgba(56,189,248,0.3);">
+                            <i class="fa-solid fa-arrows-rotate text-cyan-400"></i> 3D 드래그 회전
+                        </div>
+                        <!-- 좌측 하단 확대보기 버튼 -->
+                        <div class="pointer-events-none absolute inset-x-0 bottom-0 p-5 flex items-end z-10">
+                            <button type="button" onclick="openGlobalGlobeModal()"
+                                class="pointer-events-auto text-xs bg-accent hover:bg-sky-500 text-white px-3.5 py-1.5 rounded-full font-bold shadow flex items-center gap-1.5 transition-colors cursor-pointer"
                                 data-i18n="china_intro_map_zoom">
                                 <i class="fa-solid fa-magnifying-glass-plus"></i> 글로벌 인프라 맵 확대보기
-                            </span>
+                            </button>
                         </div>
                     </div>
                     <div class="absolute -bottom-6 -left-6 w-48 h-48 bg-accent/10 rounded-full blur-3xl z-0"></div>
@@ -3334,21 +3356,30 @@
                         <p class="text-xs text-slate-500">Global Robotics Supply Chain & Deployment Hub</p>
                     </div>
                     <button type="button"
-                        onclick="openImageModal('[ Insert Data ]/중국 지사_제조사/글로벌 네트워크/글로벌 네트워크.png', '글로벌 물류 인프라 네트워크 맵')"
+                        onclick="openGlobalGlobeModal()"
                         class="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1.5 self-start sm:self-auto cursor-pointer"
                         data-i18n="china_global_map_zoom">
                         <i class="fa-solid fa-expand"></i> 고화질 원본 확대보기
                     </button>
                 </div>
-                <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-950 relative group cursor-pointer border border-slate-200 flex items-center justify-center"
-                    onclick="openImageModal('[ Insert Data ]/중국 지사_제조사/글로벌 네트워크/글로벌 네트워크.png', '글로벌 물류 인프라 네트워크 맵')">
-                    <img src="[ Insert Data ]/중국 지사_제조사/글로벌 네트워크/글로벌 네트워크.png"
-                        onerror="this.onerror=null; this.src='assets/images/no-image.svg';"
-                        class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700"
-                        alt="글로벌 네트워크 지도 인포그래픽">
-                    <div
-                        class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-xs font-bold gap-2">
-                        <i class="fa-solid fa-magnifying-glass-plus text-accent"></i> 클릭 시 고화질 확대
+                <div class="aspect-video w-full rounded-2xl overflow-hidden bg-slate-950 relative group border border-slate-200"
+                    style="background-color:#020814;">
+                    <canvas id="ata-globe-global" data-ata-globe="global"
+                        class="w-full h-full block"
+                        aria-label="글로벌 로보틱스 공급망 3D 지구본 네트워크"></canvas>
+                    <div class="pointer-events-none absolute top-0 pt-5 px-6 text-center z-10"
+                        style="left:0; right:0; background:linear-gradient(to bottom, rgba(2,8,20,0.8), rgba(2,8,20,0));">
+                        <div class="text-base sm:text-xl font-extrabold tracking-widest uppercase"
+                            style="color:#dbeafe; text-shadow:0 0 14px rgba(56,189,248,0.6);">
+                            GLOBAL NETWORK SERVICES
+                        </div>
+                        <div class="text-xs font-medium mt-0.5" style="color:#93c5fd;">
+                            Connecting the World
+                        </div>
+                    </div>
+                    <div class="pointer-events-none absolute bottom-4 right-5 z-10 flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full"
+                        style="background:rgba(2,8,20,0.72); color:#bae6fd; border:1px solid rgba(56,189,248,0.3);">
+                        <i class="fa-solid fa-hand-pointer text-cyan-400"></i> 드래그하여 3D 지구본 회전
                     </div>
                 </div>
             </div>
@@ -4117,6 +4148,8 @@
 
                 img: '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.jpg',
 
+                heroVideoUrl: '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템_히어로.mp4',
+
                 video: '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.mp4'
 
             },
@@ -4311,6 +4344,8 @@
 
                 img: '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.jpg',
 
+                heroVideoUrl: '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템_히어로.mp4',
+
                 video: '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.mp4'
 
             },
@@ -4478,6 +4513,7 @@
                 "title": "택배차량 배송 자동화 시스템",
                 "description": "택배 차량 내 공간 활용도를 극대화하고, 작업자의 상하차 피로도를 줄여주는 차세대 스마트 배송 및 적재 자동화 솔루션입니다. 라스트마일 배송의 효율을 완성합니다.",
                 "imageUrl": "[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.jpg",
+                "heroVideoUrl": "[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템_히어로.mp4",
                 "fallbackUrl": "assets/images/no-image.svg",
                 "videoUrl": "[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.mp4",
                 "sortOrder": 1,
@@ -4940,9 +4976,13 @@
                     features = pData.features || pData.specs || [];
                 }
 
-                // [핵심 패치] imageUrl 및 videoUrl 속성 우선 바인딩
+                // [핵심 패치] imageUrl, heroVideoUrl 및 videoUrl 속성 우선 바인딩
                 imgSrc = pData.imageUrl || pData.image || pData.img || pData.thumb || "";
                 videoSrc = pData.videoUrl || pData.video || pData.videoSrc || "";
+                var heroVideoSrc = pData.heroVideoUrl || pData.heroVideo || "";
+                if (!heroVideoSrc && (pData.id === 'prod_delivery_1' || (pData.title && pData.title.indexOf('택배차량 배송 자동화 시스템') !== -1))) {
+                    heroVideoSrc = '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템_히어로.mp4';
+                }
             }
 
             // 3. DOM 요소 업데이트
@@ -4954,17 +4994,50 @@
 
             var videoEl = document.getElementById('product-detail-video');
             var imgEl = document.getElementById('product-detail-img');
+            var heroVideoEl = document.getElementById('product-detail-hero-video');
+            var heroBoxEl = document.getElementById('product-detail-hero-box');
+            var heroOverlayEl = document.getElementById('product-detail-img-overlay');
             var fallbackEl = document.getElementById('product-detail-fallback');
 
-            // 1) 상단 대표 제품 사진은 비디오 유무와 관계없이 항상 선명하게 표시
-            if (imgEl && imgSrc) {
-                imgEl.src = imgSrc;
-                imgEl.classList.remove('hidden');
+            // 1) 상단 대표 미디어: heroVideoSrc가 있으면 16:9 자동재생 영상으로, 없으면 대표 사진 표시
+            if (heroVideoEl && heroVideoSrc) {
+                if (imgEl) imgEl.classList.add('hidden');
+                if (heroOverlayEl) heroOverlayEl.classList.add('hidden');
                 if (fallbackEl) fallbackEl.classList.add('hidden');
-            } else if (imgEl) {
-                imgEl.src = '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.jpg';
-                imgEl.classList.remove('hidden');
-                if (fallbackEl) fallbackEl.classList.add('hidden');
+                if (heroBoxEl) {
+                    heroBoxEl.classList.remove('aspect-[21/9]', 'bg-white');
+                    heroBoxEl.classList.add('aspect-video', 'bg-slate-950');
+                }
+                if (heroVideoEl.getAttribute('src') !== heroVideoSrc) {
+                    heroVideoEl.src = heroVideoSrc;
+                    heroVideoEl.load();
+                }
+                heroVideoEl.muted = true;
+                heroVideoEl.loop = true;
+                heroVideoEl.classList.remove('hidden');
+                var playPromise = heroVideoEl.play();
+                if (playPromise && typeof playPromise.catch === 'function') {
+                    playPromise.catch(function () { });
+                }
+            } else {
+                if (heroVideoEl) {
+                    heroVideoEl.pause();
+                    heroVideoEl.classList.add('hidden');
+                }
+                if (heroBoxEl) {
+                    heroBoxEl.classList.remove('aspect-video', 'bg-slate-950');
+                    heroBoxEl.classList.add('aspect-[21/9]', 'bg-white');
+                }
+                if (heroOverlayEl) heroOverlayEl.classList.remove('hidden');
+                if (imgEl && imgSrc) {
+                    imgEl.src = imgSrc;
+                    imgEl.classList.remove('hidden');
+                    if (fallbackEl) fallbackEl.classList.add('hidden');
+                } else if (imgEl) {
+                    imgEl.src = '[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.jpg';
+                    imgEl.classList.remove('hidden');
+                    if (fallbackEl) fallbackEl.classList.add('hidden');
+                }
             }
 
             // 2) 하단 가동 영상은 음량 10%(volume = 0.1)로 안전하게 재생
@@ -5055,6 +5128,12 @@
             closeSolutionVideoModal();
             closeImageModal();
             closeConsultModal();
+            if (viewId !== 'product') {
+                const heroVid = document.getElementById('product-detail-hero-video');
+                if (heroVid) heroVid.pause();
+                const detailVid = document.getElementById('product-detail-video');
+                if (detailVid) detailVid.pause();
+            }
 
             const allViews = document.querySelectorAll('body > div[id^="view-"]');
             allViews.forEach(view => view.classList.add('view-hidden'));
@@ -5063,6 +5142,9 @@
             if (targetView) {
                 targetView.classList.remove('view-hidden');
                 targetView.querySelectorAll('.fade-in').forEach(el => el.classList.add('appear'));
+                if (typeof window.resizeGlobalNetworkGlobes === 'function') {
+                    setTimeout(window.resizeGlobalNetworkGlobes, 40);
+                }
             }
 
             const navbar = document.getElementById('navbar');
