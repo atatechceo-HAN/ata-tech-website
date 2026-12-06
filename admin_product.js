@@ -26,7 +26,7 @@
     // ==========================================================================
     var STORAGE_KEY_PRODUCTS = "ata_product_lineup_db"; // 브라우저 로컬 저장소 키
     var STORAGE_VERSION_KEY = "ata_product_lineup_version"; // 데이터 구조 버전 키
-    var CURRENT_STORAGE_VERSION = "20261108_v1"; // [동기화] 홈페이지 11대 핵심 솔루션과 100% 일원화 버전 // [동기화] 홈페이지 11대 핵심 솔루션과 100% 일원화 버전 // [긴급 패치] Unsplash 의존성 제거 및 내부 정적 fallback 적용 버전
+    var CURRENT_STORAGE_VERSION = "20261206_v2"; // [동기화] 홈페이지 11대 핵심 솔루션과 100% 일원화 버전 // [동기화] 홈페이지 11대 핵심 솔루션과 100% 일원화 버전 // [긴급 패치] Unsplash 의존성 제거 및 내부 정적 fallback 적용 버전
     var currentFilterCategory = "all"; // 현재 활성화된 카테고리 필터 ('all', 'delivery', 'transfer', 'sorting', 'warehouse', 'etc')
     var currentLightboxCardId = null; // 현재 열려있는 라이트박스 제품 ID 추적
 
@@ -40,7 +40,7 @@
         "category": "delivery",
         "title": "택배차량 배송 자동화 시스템",
         "description": "택배 차량 내 공간 활용도를 극대화하고, 작업자의 상하차 피로도를 줄여주는 차세대 스마트 배송 및 적재 자동화 솔루션입니다. 라스트마일 배송의 효율을 완성합니다.",
-        "imageUrl": "[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.jpg",
+        "imageUrl": "assets/images/delivery_vehicle_thumb.jpg",
         "heroVideoUrl": "[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템_히어로.mp4",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/택배차량 배송 자동화 시스템.mp4",
@@ -52,48 +52,35 @@
         ]
     },
     {
-        "id": "prod_delivery_2",
-        "category": "delivery",
-        "title": "Telescopic",
-        "description": "차량 내부 깊숙한 곳까지 컨베이어 끝단이 신축 연장되어 상하차 작업 효율을 극적으로 끌어올리는 텔레스코픽 설비입니다.",
-        "imageUrl": "[ Insert Data ]/SOLUTION/Telescopic.png",
+        "id": "prod_sorting_4split",
+        "category": "sorting",
+        "title": "4분할 방향전환장치 (특허)",
+        "description": "특허 제10-2782386호 기반 4개 사분면 팝업 휠 독립 구동 고속 정밀 분기기(4-Split Direction Converter)입니다. 이형 화물과 폴리백도 회전 없이 시간당 4,500 BPH 이상 안정적으로 다방향 분기합니다.",
+        "imageUrl": "assets/images/core_tech_light_3d.jpg",
+        "heroVideoUrl": "assets/videos/4way_conveyor_30_45_60_comparison.mp4",
         "fallbackUrl": "assets/images/no-image.svg",
-        "videoUrl": "[ Insert Data ]/SOLUTION/Telescopic.mp4",
+        "videoUrl": "assets/videos/4way_roller_operation_v2.mp4",
+        "externalUrl": "/products/4-split-converter",
         "sortOrder": 2,
         "features": [
-            "버튼 하나로 길이 자유 연장/축소",
-            "작업자 동선 최소화 및 인체공학적 작업 환경 제공",
-            "안전 센서 감지 확보"
+            "4개 사분면 팝업 휠 독립 승강·조향 제어로 화물 자세 틀어짐 제로화",
+            "시간당 4,500+ BPH 고속 연속 분기 및 오분류율 0.01% 미만",
+            "카트리지형 모듈 설계로 기존 컨베이어 라인 무중단 연동 및 3분 내 교체"
         ]
     },
     {
-        "id": "prod_transfer_1",
-        "category": "transfer",
-        "title": "Conveyors & ADD-Ons",
-        "description": "현장 레이아웃과 화물 특성에 맞춰 롤러, 벨트 등 최적의 맞춤형 구성을 제공하는 컨베이어 및 부가 설비입니다.",
-        "imageUrl": "[ Insert Data ]/SOLUTION/Conveyors & ADD-Ons.jpg",
+        "id": "prod_sorting_3",
+        "category": "sorting",
+        "title": "NBS [Narrow Belt Sorter]",
+        "description": "소형 화물을 빠르고 정확하게 분류하기 위해 개발된 좁은 벨트 형태의 고효율 특화형 소터 시스템입니다.",
+        "imageUrl": "[ Insert Data ]/SOLUTION/NBS.jpg",
         "fallbackUrl": "assets/images/no-image.svg",
-        "videoUrl": "",
+        "videoUrl": "[ Insert Data ]/SOLUTION/NBS.mp4",
         "sortOrder": 3,
         "features": [
-            "견고한 모듈형 하드웨어 설계",
-            "저소음 고효율 모터 적용",
-            "유지보수가 간편한 표준 모듈 구조"
-        ]
-    },
-    {
-        "id": "prod_transfer_2",
-        "category": "transfer",
-        "title": "AGV & AMR",
-        "description": "소형 물류 로봇을 고밀도로 배치해 단위 공간 내 분류 및 이송 효율을 극적으로 끌어올리는 유연한 자율주행 솔루션입니다.",
-        "imageUrl": "[ Insert Data ]/SOLUTION/AGV & AMR.png",
-        "fallbackUrl": "assets/images/no-image.svg",
-        "videoUrl": "[ Insert Data ]/SOLUTION/AGV & AMR.mp4",
-        "sortOrder": 4,
-        "features": [
-            "고정 인프라 없이 유연한 경로 설정",
-            "AI 알고리즘 기반 최적 경로 탐색 및 충돌 회피",
-            "야간 무인화 작업 지원"
+            "작고 가벼운 의류/잡화 화물 분류 최적화",
+            "설치 면적 최소화로 좁은 물류센터 내 도입 용이",
+            "부드러운 분류 메커니즘으로 화물 손상 방지"
         ]
     },
     {
@@ -104,7 +91,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/CBS.jpg",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/CBS.mp4",
-        "sortOrder": 5,
+        "sortOrder": 4,
         "features": [
             "시간당 수만 건의 대용량 고속 분류 처리",
             "다양한 규격 및 이형 화물의 안정적인 이송/배출",
@@ -119,26 +106,11 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/NC CBS.jpg",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/NC CBS.mp4",
-        "sortOrder": 6,
+        "sortOrder": 5,
         "features": [
             "초고속 환경에서도 흔들림 없는 화물 안정성",
             "특수 마찰 벨트 적용으로 슬립 방지",
             "실시간 데이터 기반 예지 보전 시스템 탑재"
-        ]
-    },
-    {
-        "id": "prod_sorting_3",
-        "category": "sorting",
-        "title": "NBS [Narrow Belt Sorter]",
-        "description": "소형 화물을 빠르고 정확하게 분류하기 위해 개발된 좁은 벨트 형태의 고효율 특화형 소터 시스템입니다.",
-        "imageUrl": "[ Insert Data ]/SOLUTION/NBS.jpg",
-        "fallbackUrl": "assets/images/no-image.svg",
-        "videoUrl": "[ Insert Data ]/SOLUTION/NBS.mp4",
-        "sortOrder": 7,
-        "features": [
-            "작고 가벼운 의류/잡화 화물 분류 최적화",
-            "설치 면적 최소화로 좁은 물류센터 내 도입 용이",
-            "부드러운 분류 메커니즘으로 화물 손상 방지"
         ]
     },
     {
@@ -149,7 +121,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/Wheel Sorter.jpg",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/Wheel Sorter.mp4",
-        "sortOrder": 8,
+        "sortOrder": 6,
         "features": [
             "콤팩트한 모듈 구조로 기존 컨베이어 라인에 손쉬운 인라인 삽입",
             "다양한 각도(30°, 45°, 90°)의 다방향 분류 지원",
@@ -164,11 +136,41 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/Tilt Tray Sorter.png",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/Tilt Tray Sorter.mp4",
-        "sortOrder": 9,
+        "sortOrder": 7,
         "features": [
             "민감한 화물 파손 손상 최소화",
             "다양한 크기와 형태를 동시에 수용",
             "소음이 적어 작업 환경 개선"
+        ]
+    },
+    {
+        "id": "prod_transfer_1",
+        "category": "transfer",
+        "title": "Conveyors & ADD-Ons",
+        "description": "현장 레이아웃과 화물 특성에 맞춰 롤러, 벨트 등 최적의 맞춤형 구성을 제공하는 컨베이어 및 부가 설비입니다.",
+        "imageUrl": "[ Insert Data ]/SOLUTION/Conveyors & ADD-Ons.jpg",
+        "fallbackUrl": "assets/images/no-image.svg",
+        "videoUrl": "",
+        "sortOrder": 8,
+        "features": [
+            "견고한 모듈형 하드웨어 설계",
+            "저소음 고효율 모터 적용",
+            "유지보수가 간편한 표준 모듈 구조"
+        ]
+    },
+    {
+        "id": "prod_delivery_2",
+        "category": "delivery",
+        "title": "Telescopic",
+        "description": "차량 내부 깊숙한 곳까지 컨베이어 끝단이 신축 연장되어 상하차 작업 효율을 극적으로 끌어올리는 텔레스코픽 설비입니다.",
+        "imageUrl": "[ Insert Data ]/SOLUTION/Telescopic.png",
+        "fallbackUrl": "assets/images/no-image.svg",
+        "videoUrl": "[ Insert Data ]/SOLUTION/Telescopic.mp4",
+        "sortOrder": 9,
+        "features": [
+            "버튼 하나로 길이 자유 연장/축소",
+            "작업자 동선 최소화 및 인체공학적 작업 환경 제공",
+            "안전 센서 감지 확보"
         ]
     },
     {
@@ -187,6 +189,21 @@
         ]
     },
     {
+        "id": "prod_transfer_2",
+        "category": "transfer",
+        "title": "AGV & AMR",
+        "description": "소형 물류 로봇을 고밀도로 배치해 단위 공간 내 분류 및 이송 효율을 극적으로 끌어올리는 유연한 자율주행 솔루션입니다.",
+        "imageUrl": "[ Insert Data ]/SOLUTION/AGV & AMR.png",
+        "fallbackUrl": "assets/images/no-image.svg",
+        "videoUrl": "[ Insert Data ]/SOLUTION/AGV & AMR.mp4",
+        "sortOrder": 11,
+        "features": [
+            "고정 인프라 없이 유연한 경로 설정",
+            "AI 알고리즘 기반 최적 경로 탐색 및 충돌 회피",
+            "야간 무인화 작업 지원"
+        ]
+    },
+    {
         "id": "prod_etc_1",
         "category": "etc",
         "title": "WCS [창고제어시스템]",
@@ -194,7 +211,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/WCS [창고제어시스템].png",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/WCS [창고제어시스템].mp4",
-        "sortOrder": 11,
+        "sortOrder": 12,
         "features": [
             "다기종 설비 통합 실시간 제어",
             "병목 현상 사전 감지 및 트래픽 분산",

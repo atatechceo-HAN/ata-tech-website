@@ -361,42 +361,6 @@
             html += '</div>';
         });
 
-        // 마지막 6번째 카드: 미래 로드맵 & 원본 도표 팝업 카드 (3x2 완벽 그리드)
-        html += '<div class="fade-in appear group rounded-2xl p-7 bg-gradient-to-br from-slate-50 via-white to-blue-50/50 border border-blue-200 hover:border-blue-400 transition-all duration-300 hover:-translate-y-2 shadow-sm hover:shadow-xl flex flex-col justify-between">';
-        html += '  <div>';
-        html += '    <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">';
-        html += '      <div class="flex items-center gap-3">';
-        html += '        <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-cyan-600 to-blue-500 flex items-center justify-center text-white text-xl font-black shadow-lg">';
-        html += '          <i class="fa-solid fa-compass-drafting"></i>';
-        html += '        </div>';
-        html += '        <div>';
-        html += '          <h4 class="text-2xl font-black text-slate-900 tracking-tight">ROADMAP</h4>';
-        html += '          <span class="text-xs text-blue-600 font-semibold">FUTURE & EXPANSION</span>';
-        html += '        </div>';
-        html += '      </div>';
-        html += '      <div class="w-9 h-9 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 group-hover:scale-110 transition-transform">';
-        html += '        <i class="fa-solid fa-arrow-trend-up"></i>';
-        html += '      </div>';
-        html += '    </div>';
-        html += '    <p class="text-slate-600 text-sm leading-relaxed mb-5">';
-        html += '      에이티에이기술은 스마트 물류의 혁신 모듈과 AI 헬스케어 기술의 융합을 통해 지속 가능한 미래를 구축하고 글로벌 리더로 도약하고 있습니다.';
-        html += '    </p>';
-        html += '    <div class="p-4 rounded-xl bg-white border border-slate-200 text-xs text-slate-700 space-y-2 shadow-sm">';
-        html += '      <div class="flex items-center gap-2 text-blue-700 font-semibold">';
-        html += '        <i class="fa-solid fa-diagram-project"></i> 회사 연혁 종합 도표';
-        html += '      </div>';
-        html += '      <p class="text-slate-500 leading-normal">';
-        html += '        공식 인증 연혁 도표 원본 이미지를 고해상도 팝업으로 직접 확인하실 수 있습니다.';
-        html += '      </p>';
-        html += '    </div>';
-        html += '  </div>';
-        html += '  <div class="mt-6 pt-4 border-t border-slate-100">';
-        html += '    <button type="button" onclick="openHistoryRoadmapModal()" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-500 text-white font-bold text-sm shadow-md transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer">';
-        html += '      <i class="fa-solid fa-image"></i> 원본 연혁 로드맵 보기';
-        html += '    </button>';
-        html += '  </div>';
-        html += '</div>';
-
         container.innerHTML = html;
 
         // 비동기 재렌더링(data.json 로드 등) 이후에도 부모 섹션 및 카드가 투명(opacity:0) 상태로 남지 않도록 즉시 표시 보장
