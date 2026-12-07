@@ -3521,7 +3521,7 @@ var REFERENCE_GALLERY_DB = {
             '      <!-- [좌측 메인 영역 (약 70%)] 비디오 플레이어 및 설비 분석 해설 (가로폭 100% 일치) -->',
             '      <div class="ref-main-col flex flex-col justify-start">',
             '        <div class="ref-main-stage w-full aspect-video bg-black rounded-2xl overflow-hidden relative border border-slate-800 shadow-inner flex items-center justify-center group/stage">',
-            '          <video id="ref-yt-main-video" controls playsinline webkit-playsinline x5-playsinline preload="auto"',
+            '          <video id="ref-yt-main-video" controls playsinline webkit-playsinline x5-playsinline preload="none"',
             posterSrc ? '                 poster="' + posterSrc + '"' : '',
             '                 src="' + videoSrc + '"',
             '                 data-raw-src="' + escapeHtml(activeVid.src) + '"',
