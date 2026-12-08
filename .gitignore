@@ -26,3 +26,6 @@ assets/reference/
 [ Insert Data ]/[ Movie & Photo ]/CBS/CBS_8.mp4
 
 **/CBS_8.mp4
+
+# Exclude raw CAD/source working folder (contains 148MB .STEP file & internal docs)
+\[ Insert Data \]/Modular Belt Conveyor Sorting System/

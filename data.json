@@ -372,6 +372,21 @@
       ]
     },
     {
+      "id": "prod_sorting_modular",
+      "category": "sorting",
+      "title": "Modular Belt Conveyor Sorting System",
+      "description": "액티브 롤러 모듈러 벨트(ARB)와 하부 다축 EtherCAT 스위블 휠을 결합하여 박스·폴리백 등 다양한 화물을 양방향으로 고속·정밀 분기하는 모듈러 벨트 컨베이어 분류 시스템입니다.",
+      "imageUrl": "[ Insert Data ]/SOLUTION/Modular Belt Conveyor Sorting System.jpg",
+      "fallbackUrl": "assets/images/no-image.svg",
+      "videoUrl": "[ Insert Data ]/SOLUTION/Modular Belt Conveyor Sorting System.mp4",
+      "sortOrder": 6,
+      "features": [
+        "액티브 롤러 벨트(ARB) + 9축 EtherCAT 스위블 휠 독립 제어로 시간당 3,300~5,500+ PPH 고속 양방향 분류",
+        "진입부 V-헤링본 센터링 및 20MP 상부 비전 판독 연동으로 박스·파우치·이형 화물 정밀 분기",
+        "콤팩트 750mm 슈트 피치·모듈러 구조 설계로 기존 물류 라인 확장 및 유지보수 최적화"
+      ]
+    },
+    {
       "id": "prod_sorting_4",
       "category": "sorting",
       "title": "Wheel Sorter",
@@ -379,7 +394,7 @@
       "imageUrl": "[ Insert Data ]/SOLUTION/Wheel Sorter.jpg",
       "fallbackUrl": "assets/images/no-image.svg",
       "videoUrl": "[ Insert Data ]/SOLUTION/Wheel Sorter.mp4",
-      "sortOrder": 6,
+      "sortOrder": 7,
       "features": [
         "콤팩트한 모듈 구조로 기존 컨베이어 라인에 손쉬운 인라인 삽입",
         "다양한 각도(30°, 45°, 90°)의 다방향 분류 지원",
@@ -394,7 +409,7 @@
       "imageUrl": "[ Insert Data ]/SOLUTION/Tilt Tray Sorter.png",
       "fallbackUrl": "assets/images/no-image.svg",
       "videoUrl": "[ Insert Data ]/SOLUTION/Tilt Tray Sorter.mp4",
-      "sortOrder": 7,
+      "sortOrder": 8,
       "features": [
         "민감한 화물 파손 손상 최소화",
         "다양한 크기와 형태를 동시에 수용",
@@ -409,7 +424,7 @@
       "imageUrl": "[ Insert Data ]/SOLUTION/Conveyors & ADD-Ons.jpg",
       "fallbackUrl": "assets/images/no-image.svg",
       "videoUrl": "",
-      "sortOrder": 8,
+      "sortOrder": 9,
       "features": [
         "견고한 모듈형 하드웨어 설계",
         "저소음 고효율 모터 적용",
@@ -424,7 +439,7 @@
       "imageUrl": "[ Insert Data ]/SOLUTION/Telescopic.png",
       "fallbackUrl": "assets/images/no-image.svg",
       "videoUrl": "[ Insert Data ]/SOLUTION/Telescopic.mp4",
-      "sortOrder": 9,
+      "sortOrder": 10,
       "features": [
         "버튼 하나로 길이 자유 연장/축소",
         "작업자 동선 최소화 및 인체공학적 작업 환경 제공",
@@ -439,7 +454,7 @@
       "imageUrl": "[ Insert Data ]/SOLUTION/shuttle ASRS.png",
       "fallbackUrl": "assets/images/no-image.svg",
       "videoUrl": "[ Insert Data ]/SOLUTION/shuttle ASRS.mp4",
-      "sortOrder": 10,
+      "sortOrder": 11,
       "features": [
         "고속 입출고를 통한 작업 속도 향상",
         "선반 공간 효율 극대화 및 고밀도 보관",
@@ -454,7 +469,7 @@
       "imageUrl": "[ Insert Data ]/SOLUTION/AGV & AMR.png",
       "fallbackUrl": "assets/images/no-image.svg",
       "videoUrl": "[ Insert Data ]/SOLUTION/AGV & AMR.mp4",
-      "sortOrder": 11,
+      "sortOrder": 12,
       "features": [
         "고정 인프라 없이 유연한 경로 설정",
         "AI 알고리즘 기반 최적 경로 탐색 및 충돌 회피",
@@ -469,7 +484,7 @@
       "imageUrl": "[ Insert Data ]/SOLUTION/WCS [창고제어시스템].png",
       "fallbackUrl": "assets/images/no-image.svg",
       "videoUrl": "[ Insert Data ]/SOLUTION/WCS [창고제어시스템].mp4",
-      "sortOrder": 12,
+      "sortOrder": 13,
       "features": [
         "다기종 설비 통합 실시간 제어",
         "병목 현상 사전 감지 및 트래픽 분산",
@@ -2575,6 +2590,225 @@
             "팝업 휠 분기",
             "연속 고속 분류",
             "박스/파우치 화물"
+          ]
+        }
+      ]
+    },
+    "Modular Belt Conveyor Sorting System": {
+      "id": "Modular Belt Conveyor Sorting System",
+      "title": "Modular Belt Conveyor Sorting System",
+      "subtitle": "Modular Belt Conveyor Sorting System — 액티브 롤러 모듈러 벨트(ARB) & 9축 EtherCAT 고속 양방향 분류 시스템",
+      "badge": "MODULAR BELT SORTER",
+      "icon": "fa-table-cells",
+      "overview": "액티브 롤러 모듈러 벨트(ARB)와 하부 다축 EtherCAT 스위블 휠을 결합하여 박스·파우치·이형 화물을 양방향으로 고속·정밀 분기하는 모듈러 벨트 컨베이어 분류 시스템 실가동 현장입니다. 진입부 센터링과 20MP 상부 비전 판독을 연동하여 시간당 3,300~5,500+ PPH의 안정적인 연속 분류 성능을 구현합니다.",
+      "tags": [
+        "Modular Belt Sorter",
+        "액티브 롤러 벨트(ARB)",
+        "9축 EtherCAT 제어",
+        "고속 양방향 분기"
+      ],
+      "videoTemplates": [],
+      "photoTemplates": [],
+      "videoCount": 5,
+      "photoCount": 6,
+      "videos": [
+        {
+          "id": "Modular Belt Conveyor Sorting System-vid-1",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 1,
+          "fileName": "MBS_1.mp4",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_1.mp4",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_1.mp4",
+          "thumb": "assets/images/ref_thumbs/Modular_Belt__MBS_1.jpg",
+          "fallbackThumb": "assets/images/ref_thumbs/Modular_Belt__MBS_1.jpg",
+          "clipCode": "Modular Belt 영상 #01",
+          "title": "[Modular Belt 영상 #01] 광폭 액티브 롤러 모듈러 벨트(ARB) 박스 연속 고속 분기 실증",
+          "desc": "광폭 액티브 롤러 모듈러 벨트 컨베이어 상에서 박스 화물이 멈춤 없이 부드럽게 좌·우 분기 라인으로 고속 분류되는 실제 현장 가동 영상입니다.",
+          "tags": [
+            "Modular Belt Sorter",
+            "액티브 롤러 벨트(ARB)",
+            "박스 고속 분기",
+            "연속 분류"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-vid-2",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 2,
+          "fileName": "MBS_2.mp4",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_2.mp4",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_2.mp4",
+          "thumb": "assets/images/ref_thumbs/Modular_Belt__MBS_2.jpg",
+          "fallbackThumb": "assets/images/ref_thumbs/Modular_Belt__MBS_2.jpg",
+          "clipCode": "Modular Belt 영상 #02",
+          "title": "[Modular Belt 영상 #02] 6구 양방향 모듈러 벨트 분류기 & 상부 비전 판독 가동",
+          "desc": "상부 비전 바코드 판독 갠트리와 6구 양방향 슈트가 결합된 모듈러 벨트 소터의 정밀 자동 분류 및 고속 배출 테스트 영상입니다.",
+          "tags": [
+            "6구 양방향 분류",
+            "20MP 비전 판독",
+            "EtherCAT 제어",
+            "현장 실증"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-vid-3",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 3,
+          "fileName": "MBS_3.mp4",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_3.mp4",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_3.mp4",
+          "thumb": "assets/images/ref_thumbs/Modular_Belt__MBS_3.jpg",
+          "fallbackThumb": "assets/images/ref_thumbs/Modular_Belt__MBS_3.jpg",
+          "clipCode": "Modular Belt 영상 #03",
+          "title": "[Modular Belt 영상 #03] 대형 물류센터 다슈트 모듈러 벨트 소터 연속 분류 라인",
+          "desc": "대규모 물류 허브 현장에 구축된 장거리 다슈트 모듈러 벨트 컨베이어 분류 시스템의 연속 고속 가동 실증 영상입니다.",
+          "tags": [
+            "다슈트 소터",
+            "물류 허브 구축",
+            "연속 고속 분류",
+            "모듈러 확장"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-vid-4",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 4,
+          "fileName": "MBS_4.mp4",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_4.mp4",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_4.mp4",
+          "thumb": "assets/images/ref_thumbs/Modular_Belt__MBS_4.jpg",
+          "fallbackThumb": "assets/images/ref_thumbs/Modular_Belt__MBS_4.jpg",
+          "clipCode": "Modular Belt 영상 #04",
+          "title": "[Modular Belt 영상 #04] 액티브 롤러 벨트(ARB) 소포·파우치 고속 좌측 분기 시연",
+          "desc": "하부 스위블 휠 구동으로 택배 소포와 파우치 화물을 충격 없이 매끄럽게 분기 배출하는 액티브 롤러 벨트 클로즈업 시연 영상입니다.",
+          "tags": [
+            "소포·파우치 분류",
+            "무충격 분기",
+            "스위블 휠 구동",
+            "클로즈업"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-vid-5",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 5,
+          "fileName": "MBS_5.mp4",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_5.mp4",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_5.mp4",
+          "thumb": "assets/images/ref_thumbs/Modular_Belt__MBS_5.jpg",
+          "fallbackThumb": "assets/images/ref_thumbs/Modular_Belt__MBS_5.jpg",
+          "clipCode": "Modular Belt 영상 #05",
+          "title": "[Modular Belt 영상 #05] 모듈러 벨트 소터 고속 주행 및 저소음 구동 테스트",
+          "desc": "모듈러 벨트 컨베이어 본체의 고속 주행 안정성과 저소음 구동 특성을 점검하는 출고 전 시운전(FAT) 테스트 영상입니다.",
+          "tags": [
+            "FAT 시운전",
+            "고속 주행",
+            "저소음 구동",
+            "내구성 검증"
+          ]
+        }
+      ],
+      "photos": [
+        {
+          "id": "Modular Belt Conveyor Sorting System-pho-1",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 1,
+          "fileName": "MBS_P1.jpg",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P1.jpg",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P1.jpg",
+          "thumb": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P1.jpg",
+          "clipCode": "Modular Belt 포토 #01",
+          "title": "[Modular Belt 포토 #01] 광폭 액티브 롤러 모듈러 벨트 박스 분류 라인",
+          "desc": "대형 박스 화물이 광폭 액티브 롤러 모듈러 벨트 위를 고속으로 주행하며 자동 분류되는 실제 물류 현장 사진입니다.",
+          "tags": [
+            "Modular Belt Sorter",
+            "광폭 ARB 벨트",
+            "박스 자동 분류"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-pho-2",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 2,
+          "fileName": "MBS_P2.jpg",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P2.jpg",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P2.jpg",
+          "thumb": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P2.jpg",
+          "clipCode": "Modular Belt 포토 #02",
+          "title": "[Modular Belt 포토 #02] 6구 양방향 슈트 모듈러 벨트 분류기 & 상부 비전 갠트리",
+          "desc": "좌·우 6구 양방향 배출 슈트와 상부 비전 판독 갠트리, 고효율 감속기 구동부가 결합된 모듈러 벨트 분류기 전경입니다.",
+          "tags": [
+            "6구 양방향 슈트",
+            "상부 비전 갠트리",
+            "정밀 구동부"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-pho-3",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 3,
+          "fileName": "MBS_P3.jpg",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P3.jpg",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P3.jpg",
+          "thumb": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P3.jpg",
+          "clipCode": "Modular Belt 포토 #03",
+          "title": "[Modular Belt 포토 #03] 대형 물류센터 다슈트 모듈러 벨트 소터 설치 전경",
+          "desc": "장거리 다슈트 구성으로 물류 허브에 납품·설치된 모듈러 벨트 컨베이어 소터 라인의 현장 전경입니다.",
+          "tags": [
+            "다슈트 라인",
+            "물류 허브",
+            "대규모 구축"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-pho-4",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 4,
+          "fileName": "MBS_P4.jpg",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P4.jpg",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P4.jpg",
+          "thumb": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P4.jpg",
+          "clipCode": "Modular Belt 포토 #04",
+          "title": "[Modular Belt 포토 #04] 상부 20MP 비전 바코드 리더 및 인피드 진입부",
+          "desc": "고해상도 산업용 비전 카메라·LED 스트로브 조명과 인피드 벨트 컨베이어가 정밀 정렬된 진입 구간 구조입니다.",
+          "tags": [
+            "20MP 비전 리더",
+            "인피드 진입부",
+            "바코드 자동 인식"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-pho-5",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 5,
+          "fileName": "MBS_P5.jpg",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P5.jpg",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P5.jpg",
+          "thumb": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P5.jpg",
+          "clipCode": "Modular Belt 포토 #05",
+          "title": "[Modular Belt 포토 #05] 액티브 롤러 모듈러 벨트 소포 고속 분기 클로즈업",
+          "desc": "택배 소포가 액티브 롤러 모듈러 벨트 위에서 측면 분기 컨베이어로 부드럽게 전환되는 순간을 포착한 현장 사진입니다.",
+          "tags": [
+            "소포 고속 분기",
+            "액티브 롤러",
+            "정밀 제어"
+          ]
+        },
+        {
+          "id": "Modular Belt Conveyor Sorting System-pho-6",
+          "folder": "Modular Belt Conveyor Sorting System",
+          "index": 6,
+          "fileName": "MBS_P6.jpg",
+          "src": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P6.jpg",
+          "fallbackSrc": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P6.jpg",
+          "thumb": "[ Insert Data ]/[ Movie & Photo ]/Modular Belt Conveyor Sorting System/MBS_P6.jpg",
+          "clipCode": "Modular Belt 포토 #06",
+          "title": "[Modular Belt 포토 #06] 모듈러 벨트 컨베이어 본체 및 양방향 슈트 구조",
+          "desc": "내마모성 모듈러 링크 벨트와 양방향 분기 슈트 프레임이 일체형으로 조립된 설비 본체 디테일입니다.",
+          "tags": [
+            "모듈러 링크 벨트",
+            "양방향 슈트",
+            "유지보수 최적화"
           ]
         }
       ]

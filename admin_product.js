@@ -26,7 +26,7 @@
     // ==========================================================================
     var STORAGE_KEY_PRODUCTS = "ata_product_lineup_db"; // 브라우저 로컬 저장소 키
     var STORAGE_VERSION_KEY = "ata_product_lineup_version"; // 데이터 구조 버전 키
-    var CURRENT_STORAGE_VERSION = "20261206_v2"; // [동기화] 홈페이지 11대 핵심 솔루션과 100% 일원화 버전 // [동기화] 홈페이지 11대 핵심 솔루션과 100% 일원화 버전 // [긴급 패치] Unsplash 의존성 제거 및 내부 정적 fallback 적용 버전
+    var CURRENT_STORAGE_VERSION = "20261208_v3"; // [동기화] 홈페이지 13대 핵심 솔루션(6번 Modular Belt Conveyor Sorting System 추가) 일원화 버전
     var currentFilterCategory = "all"; // 현재 활성화된 카테고리 필터 ('all', 'delivery', 'transfer', 'sorting', 'warehouse', 'etc')
     var currentLightboxCardId = null; // 현재 열려있는 라이트박스 제품 ID 추적
 
@@ -114,6 +114,21 @@
         ]
     },
     {
+        "id": "prod_sorting_modular",
+        "category": "sorting",
+        "title": "Modular Belt Conveyor Sorting System",
+        "description": "액티브 롤러 모듈러 벨트(ARB)와 하부 다축 EtherCAT 스위블 휠을 결합하여 박스·폴리백 등 다양한 화물을 양방향으로 고속·정밀 분기하는 모듈러 벨트 컨베이어 분류 시스템입니다.",
+        "imageUrl": "[ Insert Data ]/SOLUTION/Modular Belt Conveyor Sorting System.jpg",
+        "fallbackUrl": "assets/images/no-image.svg",
+        "videoUrl": "[ Insert Data ]/SOLUTION/Modular Belt Conveyor Sorting System.mp4",
+        "sortOrder": 6,
+        "features": [
+            "액티브 롤러 벨트(ARB) + 9축 EtherCAT 스위블 휠 독립 제어로 시간당 3,300~5,500+ PPH 고속 양방향 분류",
+            "진입부 V-헤링본 센터링 및 20MP 상부 비전 판독 연동으로 박스·파우치·이형 화물 정밀 분기",
+            "콤팩트 750mm 슈트 피치·모듈러 구조 설계로 기존 물류 라인 확장 및 유지보수 최적화"
+        ]
+    },
+    {
         "id": "prod_sorting_4",
         "category": "sorting",
         "title": "Wheel Sorter",
@@ -121,7 +136,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/Wheel Sorter.jpg",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/Wheel Sorter.mp4",
-        "sortOrder": 6,
+        "sortOrder": 7,
         "features": [
             "콤팩트한 모듈 구조로 기존 컨베이어 라인에 손쉬운 인라인 삽입",
             "다양한 각도(30°, 45°, 90°)의 다방향 분류 지원",
@@ -136,7 +151,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/Tilt Tray Sorter.png",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/Tilt Tray Sorter.mp4",
-        "sortOrder": 7,
+        "sortOrder": 8,
         "features": [
             "민감한 화물 파손 손상 최소화",
             "다양한 크기와 형태를 동시에 수용",
@@ -151,7 +166,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/Conveyors & ADD-Ons.jpg",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "",
-        "sortOrder": 8,
+        "sortOrder": 9,
         "features": [
             "견고한 모듈형 하드웨어 설계",
             "저소음 고효율 모터 적용",
@@ -166,7 +181,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/Telescopic.png",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/Telescopic.mp4",
-        "sortOrder": 9,
+        "sortOrder": 10,
         "features": [
             "버튼 하나로 길이 자유 연장/축소",
             "작업자 동선 최소화 및 인체공학적 작업 환경 제공",
@@ -181,7 +196,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/shuttle ASRS.png",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/shuttle ASRS.mp4",
-        "sortOrder": 10,
+        "sortOrder": 11,
         "features": [
             "고속 입출고를 통한 작업 속도 향상",
             "선반 공간 효율 극대화 및 고밀도 보관",
@@ -196,7 +211,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/AGV & AMR.png",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/AGV & AMR.mp4",
-        "sortOrder": 11,
+        "sortOrder": 12,
         "features": [
             "고정 인프라 없이 유연한 경로 설정",
             "AI 알고리즘 기반 최적 경로 탐색 및 충돌 회피",
@@ -211,7 +226,7 @@
         "imageUrl": "[ Insert Data ]/SOLUTION/WCS [창고제어시스템].png",
         "fallbackUrl": "assets/images/no-image.svg",
         "videoUrl": "[ Insert Data ]/SOLUTION/WCS [창고제어시스템].mp4",
-        "sortOrder": 12,
+        "sortOrder": 13,
         "features": [
             "다기종 설비 통합 실시간 제어",
             "병목 현상 사전 감지 및 트래픽 분산",
@@ -320,6 +335,20 @@
             "en": "A high-efficiency narrow belt sortation system specifically engineered for fast, precise sorting of small to medium parcels and polybags.",
             "cn": "专为轻小件包裹、服装杂货及软包袋装高速精准分流而量身打造的高性价比窄皮带特化型自动分拣系统。",
             "ja": "小型・軽量小包を高速かつ正確に仕分けるために設計された、ナローベルト方式の高効率特化型ソーターシステムです。"
+        }
+    },
+    "prod_sorting_modular": {
+        "title": {
+            "ko": "Modular Belt Conveyor Sorting System",
+            "en": "Modular Belt Conveyor Sorting System",
+            "cn": "Modular Belt Conveyor Sorting System [模组带分拣系统]",
+            "ja": "Modular Belt Conveyor Sorting System [モジュラーベルトソーター]"
+        },
+        "desc": {
+            "ko": "액티브 롤러 모듈러 벨트(ARB)와 하부 다축 EtherCAT 스위블 휠을 결합하여 박스·폴리백 등 다양한 화물을 양방향으로 고속·정밀 분기하는 모듈러 벨트 컨베이어 분류 시스템입니다.",
+            "en": "A high-speed bidirectional sortation system combining an Active Roller Modular Belt (ARB) with multi-axis EtherCAT swivel wheels to smoothly divert boxes, polybags, and irregular parcels.",
+            "cn": "融合主动滚珠模组网带（ARB）与底部多轴EtherCAT转向摆轮的高速双向分拣系统，可对纸箱、软包及异形包裹实现高精度连续分流。",
+            "ja": "アクティブローラーモジュラーベルト（ARB）と多軸EtherCATスイベルホイールを組み合わせ、段ボールからポリバッグまで双方向に高速・高精度仕分けを行うモジュラーベルト分類システムです。"
         }
     },
     "prod_sorting_4": {
