@@ -47,9 +47,9 @@
             letter-spacing: -0.02em;
         }
         .hero-gradient {
-            background: radial-gradient(circle at 70% 30%, rgba(14, 165, 233, 0.15), transparent 50%),
-                        radial-gradient(circle at 20% 80%, rgba(2, 132, 199, 0.2), transparent 50%),
-                        #0f172a;
+            background: radial-gradient(circle at 75% 25%, rgba(14, 165, 233, 0.08), transparent 50%),
+                        linear-gradient(135deg, #fdfbf7 0%, #f8f4ec 55%, #f3eee3 100%);
+            border-bottom: 1px solid #e7e0d2;
         }
 
         /* 4개국어 드롭다운 메뉴 스타일 */
@@ -337,65 +337,63 @@
     <!-- ======================================================== -->
     <!-- [HERO 섹션 - 핵심 키워드 H1 배치 및 특허 강조] -->
     <!-- ======================================================== -->
-    <section class="hero-gradient text-white py-20 lg:py-28 relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/85 to-transparent z-0"></div>
-        
+    <section class="hero-gradient text-slate-900 py-20 lg:py-28 relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div class="lg:col-span-7 space-y-6">
                 <!-- 특허 및 인증 배지 -->
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/20 border border-sky-400/40 text-sky-300 text-xs sm:text-sm font-semibold tracking-wide backdrop-blur-md" data-i18n="pwd_hero_badge_pat">
-                    <i class="fa-solid fa-award text-amber-400"></i>
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-200 text-sky-700 text-xs sm:text-sm font-semibold tracking-wide shadow-sm" data-i18n="pwd_hero_badge_pat">
+                    <i class="fa-solid fa-award text-amber-500"></i>
                     특허 등록 제 10-2956028 호 공식 인증 기술
                 </div>
 
                 <!-- 핵심 키워드 H1 -->
-                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight">
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 leading-tight tracking-tight">
                     <span data-i18n="pwd_hero_title">특허 기반 4분할 독립 구동 팝업 휠 방향전환장치 (고속 정밀 분기기)</span>
-                    <span class="block text-sky-400 text-2xl sm:text-3xl lg:text-4xl font-extrabold mt-2" data-i18n="pwd_hero_title_sub">4-Split Direction Converter · 다방향 물류 분기기</span>
+                    <span class="block text-sky-600 text-2xl sm:text-3xl lg:text-4xl font-extrabold mt-2" data-i18n="pwd_hero_title_sub">4-Split Direction Converter · 다방향 물류 분기기</span>
                 </h1>
 
-                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl font-light" data-i18n="pwd_hero_desc">
-                    4개 휠의 <strong class="text-white font-semibold">개별 독립 모터 제어 메커니즘</strong>을 채택하여 물류 컨베이어 라인의 속도 저하와 병목을 완벽히 해결합니다. 
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="pwd_hero_desc">
+                    4개 휠의 <strong class="text-slate-900 font-semibold">개별 독립 모터 제어 메커니즘</strong>을 채택하여 물류 컨베이어 라인의 속도 저하와 병목을 완벽히 해결합니다. 
                     360도 전방향 가변 각도 분기, 충격 없는 저소음 고속 분류로 현장의 생산성을 극대화합니다.
                 </p>
 
                 <!-- 핵심 기술 수치 4종 그리드 -->
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
-                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/10">
-                        <span class="block text-2xl sm:text-3xl font-extrabold text-sky-400" data-i18n="pwd_stat_1_val">4,500<span class="text-sm text-slate-300 font-normal"> pcs/h</span></span>
-                        <span class="text-xs text-slate-300 font-medium mt-1 block" data-i18n="pwd_stat_1_lbl">초고속 처리 성능</span>
+                    <div class="bg-white/95 backdrop-blur-md p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <span class="block text-2xl sm:text-3xl font-extrabold text-sky-600" data-i18n="pwd_stat_1_val">4,500<span class="text-sm text-slate-500 font-normal"> pcs/h</span></span>
+                        <span class="text-xs text-slate-600 font-medium mt-1 block" data-i18n="pwd_stat_1_lbl">초고속 처리 성능</span>
                     </div>
-                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/10">
-                        <span class="block text-2xl sm:text-3xl font-extrabold text-sky-400" data-i18n="pwd_stat_2_val">360°<span class="text-sm text-slate-300 font-normal"> 자유 분기</span></span>
-                        <span class="text-xs text-slate-300 font-medium mt-1 block" data-i18n="pwd_stat_2_lbl">가변 다방향 전환</span>
+                    <div class="bg-white/95 backdrop-blur-md p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <span class="block text-2xl sm:text-3xl font-extrabold text-sky-600" data-i18n="pwd_stat_2_val">360°<span class="text-sm text-slate-500 font-normal"> 자유 분기</span></span>
+                        <span class="text-xs text-slate-600 font-medium mt-1 block" data-i18n="pwd_stat_2_lbl">가변 다방향 전환</span>
                     </div>
-                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/10">
-                        <span class="block text-2xl sm:text-3xl font-extrabold text-sky-400" data-i18n="pwd_stat_3_val">40%<span class="text-sm text-slate-300 font-normal"> 절감</span></span>
-                        <span class="text-xs text-slate-300 font-medium mt-1 block" data-i18n="pwd_stat_3_lbl">구동 에너지 소비율</span>
+                    <div class="bg-white/95 backdrop-blur-md p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <span class="block text-2xl sm:text-3xl font-extrabold text-sky-600" data-i18n="pwd_stat_3_val">40%<span class="text-sm text-slate-500 font-normal"> 절감</span></span>
+                        <span class="text-xs text-slate-600 font-medium mt-1 block" data-i18n="pwd_stat_3_lbl">구동 에너지 소비율</span>
                     </div>
-                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/10">
-                        <span class="block text-2xl sm:text-3xl font-extrabold text-sky-400" data-i18n="pwd_stat_4_val">0.01%<span class="text-sm text-slate-300 font-normal"> 이하</span></span>
-                        <span class="text-xs text-slate-300 font-medium mt-1 block" data-i18n="pwd_stat_4_lbl">라인 고장 정지율</span>
+                    <div class="bg-white/95 backdrop-blur-md p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <span class="block text-2xl sm:text-3xl font-extrabold text-sky-600" data-i18n="pwd_stat_4_val">0.01%<span class="text-sm text-slate-500 font-normal"> 이하</span></span>
+                        <span class="text-xs text-slate-600 font-medium mt-1 block" data-i18n="pwd_stat_4_lbl">라인 고장 정지율</span>
                     </div>
                 </div>
 
                 <!-- 행동 유도(CTA) 버튼 -->
                 <div class="flex flex-wrap gap-4 pt-4">
-                    <a href="#contact-quote" class="px-6 py-3.5 rounded-xl font-bold text-slate-900 bg-sky-400 hover:bg-sky-300 shadow-lg shadow-sky-500/30 transition-all flex items-center gap-2" data-i18n="pwd_btn_quote">
+                    <a href="#contact-quote" class="px-6 py-3.5 rounded-xl font-bold text-white bg-sky-600 hover:bg-sky-700 shadow-lg shadow-sky-500/20 transition-all flex items-center gap-2" data-i18n="pwd_btn_quote">
                         <i class="fa-solid fa-file-invoice"></i> 설비 사양 및 맞춤 견적 문의
                     </a>
-                    <a href="#mechanism" class="px-6 py-3.5 rounded-xl font-semibold text-white bg-white/10 hover:bg-white/20 border border-white/20 backdrop-blur-md transition-all flex items-center gap-2" data-i18n="pwd_btn_3d">
-                        <i class="fa-solid fa-cube"></i> 3D 구동 메커니즘 보기
+                    <a href="#mechanism" class="px-6 py-3.5 rounded-xl font-semibold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 shadow-sm transition-all flex items-center gap-2" data-i18n="pwd_btn_3d">
+                        <i class="fa-solid fa-cube text-sky-600"></i> 3D 구동 메커니즘 보기
                     </a>
                 </div>
             </div>
 
             <!-- 우측 대표 3D 비주얼 쇼케이스 -->
             <div class="lg:col-span-5">
-                <div class="relative rounded-2xl overflow-hidden border border-white/20 shadow-2xl group bg-slate-900/60 p-2">
+                <div class="relative rounded-2xl overflow-hidden border border-slate-200 shadow-xl group bg-white p-2">
                     <img src="핵심기술개요_3d.jpg" alt="4분할 방향전환장치 4분할 팝업 휠 고속 분기기 3D 구조도 - 4-Split Direction Converter" class="w-full h-auto rounded-xl object-cover transform group-hover:scale-105 transition-transform duration-500">
-                    <div class="absolute bottom-4 left-4 right-4 bg-slate-900/90 backdrop-blur-md p-4 rounded-xl border border-white/10 text-xs text-slate-200">
-                        <p class="font-bold text-white text-sm mb-1" data-i18n="pwd_3d_box_title"><i class="fa-solid fa-microchip text-sky-400 mr-1.5"></i> 4분할 독립 구동 팝업 휠 아키텍처</p>
+                    <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-4 rounded-xl border border-slate-200 shadow-md text-xs text-slate-600">
+                        <p class="font-bold text-slate-900 text-sm mb-1" data-i18n="pwd_3d_box_title"><i class="fa-solid fa-microchip text-sky-600 mr-1.5"></i> 4분할 독립 구동 팝업 휠 아키텍처</p>
                         <span data-i18n="pwd_3d_box_desc">4개의 휠이 독립된 서보/BLDC 모터에 의해 0.05초 단위로 실시간 회전축을 연동 제어합니다.</span>
                     </div>
                 </div>
