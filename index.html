@@ -713,6 +713,7 @@
             position: relative;
             width: 100%;
             -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
         }
 
         * {
@@ -1206,6 +1207,7 @@
             inset: 0 !important;
             z-index: 99998 !important;
             background-color: rgba(15, 23, 42, 0.72) !important;
+            -webkit-backdrop-filter: blur(6px) !important;
             backdrop-filter: blur(6px) !important;
             overscroll-behavior: contain;
         }
@@ -4102,7 +4104,7 @@
 
                 </div>
 
-                <button onclick="toggleChat()"
+                <button type="button" onclick="toggleChat()" aria-label="AI 챗봇 닫기" title="AI 챗봇 닫기"
                     class="text-slate-400 hover:text-slate-700 transition-colors focus:outline-none p-1 rounded-lg hover:bg-slate-100">
 
                     <i class="fa-solid fa-xmark text-xl"></i>
@@ -4139,7 +4141,7 @@
                     class="flex-1 bg-white text-slate-800 rounded-full px-4 py-2.5 text-sm border border-slate-300 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 placeholder-slate-400 transition-all"
                     onkeypress="if(event.key === 'Enter') sendChatMessage()">
 
-                <button onclick="sendChatMessage()"
+                <button type="button" onclick="sendChatMessage()" aria-label="메시지 전송" title="메시지 전송"
                     class="bg-blue-600 hover:bg-blue-500 text-white p-2.5 rounded-full transition-all shadow-md focus:outline-none flex-shrink-0 active:scale-95">
 
                     <i class="fa-solid fa-paper-plane text-sm ml-0.5"></i>
@@ -4152,7 +4154,7 @@
 
 
 
-        <button id="ai-chat-btn" onclick="toggleChat()"
+        <button type="button" id="ai-chat-btn" onclick="toggleChat()" aria-label="ATA AI 어시스턴트 열기" title="ATA AI 어시스턴트 열기"
             class="pointer-events-auto bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white w-14 h-14 rounded-full shadow-2xl hover:shadow-cyan-500/30 hover:scale-105 transition-all duration-300 flex items-center justify-center focus:outline-none ring-4 ring-cyan-500/20 border border-cyan-400/30">
 
             <i class="fa-solid fa-comment-dots text-2xl"></i>
