@@ -2,20 +2,75 @@
 # 주식회사 에이티에이기술 (ATA TECH) - robots.txt
 # 
 # [역할 설명]
-# 이 파일은 검색엔진 크롤러 로봇(구글봇, 네이버 Yeti봇 등)에게 웹사이트 내 수집 가능한 
-# 페이지 범위를 안내하고, 사이트맵의 정확한 위치를 알려주는 표준 설정 파일입니다.
+# 이 파일은 검색엔진 크롤러(구글, 네이버, Bing) 및 생성형 AI 검색 크롤러
+# (ChatGPT, Perplexity, Gemini, Claude 등)에게 웹사이트 내 수집 가능한
+# 공개 페이지 범위를 명시적으로 허용하고, 관리자/임시 경로를 보호하며,
+# 사이트맵의 정확한 위치를 안내하는 표준 설정 파일입니다.
 # ==============================================================================
 
-# 모든 검색 로봇(구글, 네이버, 다음, Bing 등)을 대상으로 지정
-User-agent: *
-
-# 사이트 내 모든 공개 페이지의 수집 및 크롤링 허용
+# ------------------------------------------------------------------------------
+# 1. 주요 AI 검색 엔진 및 생성형 AI 크롤러 명시적 허용 (GEO 최적화)
+# ------------------------------------------------------------------------------
+User-agent: OAI-SearchBot
 Allow: /
-
-# 작업용 임시 폴더 및 Cloudflare 내부 경로 크롤링 차단
+Disallow: /admin/
+Disallow: /cdn-cgi/
 Disallow: /[ Working ]/
 Disallow: /%5B%20Working%20%5D/
-Disallow: /cdn-cgi/
 
-# 검색 로봇이 사이트의 전체 구조를 빠르게 색인(인덱싱)할 수 있도록 사이트맵 위치 지정
+User-agent: GPTBot
+Allow: /
+Disallow: /admin/
+Disallow: /cdn-cgi/
+Disallow: /[ Working ]/
+Disallow: /%5B%20Working%20%5D/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /cdn-cgi/
+Disallow: /[ Working ]/
+Disallow: /%5B%20Working%20%5D/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin/
+Disallow: /cdn-cgi/
+Disallow: /[ Working ]/
+Disallow: /%5B%20Working%20%5D/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin/
+Disallow: /cdn-cgi/
+Disallow: /[ Working ]/
+Disallow: /%5B%20Working%20%5D/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /cdn-cgi/
+Disallow: /[ Working ]/
+Disallow: /%5B%20Working%20%5D/
+
+User-agent: Yeti
+Allow: /
+Disallow: /admin/
+Disallow: /cdn-cgi/
+Disallow: /[ Working ]/
+Disallow: /%5B%20Working%20%5D/
+
+# ------------------------------------------------------------------------------
+# 2. 기타 모든 일반 검색 로봇 기본 정책
+# ------------------------------------------------------------------------------
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /cdn-cgi/
+Disallow: /[ Working ]/
+Disallow: /%5B%20Working%20%5D/
+
+# ------------------------------------------------------------------------------
+# 3. 사이트맵 위치 안내
+# ------------------------------------------------------------------------------
 Sitemap: https://ata-tech.co.kr/sitemap.xml
