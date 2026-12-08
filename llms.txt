@@ -34,3 +34,40 @@
 - **전화 문의**: 대표전화 031-8055-8763 / 본사 직통 기술 상담 010-8062-1262
 - **이메일 문의**: atatech.ceo@gmail.com
 - **온라인 문의**: https://ata-tech.co.kr/#contact
+
+---
+
+# ATA TECH Co., Ltd. — English Company & Product Overview
+
+> B2B Logistics Automation Engineering Specialist in Korea — Proprietary 4-Split Independent Pop-Up Wheel Direction Converter (Patent No. 10-2782386), KAIA-Certified Vehicle-Mounted Automated Cargo Sorting & Transfer System, Narrow Belt Sorter (NBS), Cross Belt Sorter (CBS), High-Speed Wheel Sorter, and Telescopic Conveyor.
+
+## Company Profile
+- **Company Name**: ATA TECH Co., Ltd. (주식회사 에이티에이기술)
+- **CEO**: Yunekyu HAN (한윤규)
+- **Founded**: January 2022
+- **Headquarters**: #1402, Bldg B, Hyundai Terra Tower CMC, 35, Sumogwon-ro 88beon-gil, Osan-si, Gyeonggi-do, 18118, South Korea
+- **Contact Email**: atatech.ceo@gmail.com
+- **Phone**: +82-31-8055-8763 / Direct Engineering Desk: +82-10-8062-1262
+- **Official Website**: https://ata-tech.co.kr/
+
+## Certifications, Patents & Global Milestones
+- **Quality & Environmental Management**: ISO 9001 Certified, ISO 14001 Certified
+- **Government Technology Certification**: KAIA (Korea Agency for Infrastructure Technology Advancement, Ministry of Land, Infrastructure and Transport) Certified Excellent Technology
+- **Corporate Recognition**: Certified Venture Enterprise (South Korea)
+- **Intellectual Property**: 5 Registered Patents (including Patent No. 10-2782386 & 10-2956028 for 4-Split Direction Converter and Patent No. 10-2317010 & 10-2782386 for Vehicle-Mounted Automated Cargo Sorting System)
+- **Global Exhibition**: CES 2025 Las Vegas (Eureka Park, K-Startup Pavilion) Official Exhibitor
+- **Key B2B Open Innovation PoC Track Record**: Successfully conducted Proof-of-Concept (PoC) and technology verification projects with major Korean enterprise groups including Lotte, Samsung Heavy Industries, and Hwaseung Chemical.
+
+## Core Proprietary Systems & Clean URLs
+- [4-Split Direction Converter (Technical Overview & Specs)](https://ata-tech.co.kr/products/4-split-converter): Independent 4-zone servo/BLDC pop-up wheel diverter (Patent No. 10-2782386). Achieves 4,500+ BPH high-speed continuous multi-angle sorting (30°/45°/90° & 360°), zero parcel spin for irregular/polybag parcels, <65 dB low noise, and cartridge-type modular retrofit onto existing conveyor lines (PLC/WCS/WMS compatible).
+- [4-Split Direction Converter (Multilingual Technical Whitepaper)](https://ata-tech.co.kr/popup-wheel-diverter): Comparative engineering analysis vs. conventional unified wheel sorters, 3D cam-servo lifting mechanism, and standard specification table.
+- [Vehicle-Mounted Automated Cargo Sorting & Transfer System (Smart Cargo Sorter)](https://ata-tech.co.kr/products/vehicle-cargo-sorter): KAIA-certified automated sorting & conveyor system installed inside 1-ton to 5-ton delivery trucks and wing-body vehicles. Powered directly by vehicle DC 12V/24V battery, reducing loading/unloading time by 50%+ and driver musculoskeletal fatigue by 70% (1,200–1,800 BPH).
+- [Vehicle-Mounted Cargo Sorting System (KAIA Showcase)](https://ata-tech.co.kr/vehicle-mounted-sorting-system): Live vehicle demonstration video, 4-step loading-to-unloading workflow, and compatible fleet specifications.
+- [Narrow Belt Sorter (NBS)](https://ata-tech.co.kr/products/nbs-sorter): Pure electric PMLM-driven narrow belt sorter handling 0.2 kg polybags to 60 kg cartons at 6,000–10,000 BPH. Compact inline footprint for mid-size & fulfillment centers, 10-minute modular carrier replacement (8 bolts), 6-week standard lead time, and ~1.6-year ROI.
+- [Cross Belt Sorter (CBS / NC CBS) & High-Speed Wheel Sorter](https://ata-tech.co.kr/products/cbs-wheel-sorter): Mega-hub loop Cross Belt Sorter (12,000–24,000+ BPH, <0.01% mis-sort rate, predictive maintenance) and compact inline High-Speed Wheel Sorter (4,500–6,000 BPH) for parcel hubs and 3PL terminals.
+- [Telescopic Conveyor & Custom Conveying Systems](https://ata-tech.co.kr/products/telescopic-conveyor): 2- to 5-stage extendable dock loading/unloading conveyors (8m–20m reach, 2,500–4,000 BPH) for 5–11 ton trucks and 20ft/40ft containers, plus turnkey roller/belt/diverter conveying integration.
+
+## B2B Inquiry & Global Partnership
+- **Services**: Turnkey logistics center automation, existing conveyor retrofit, custom CAD layout & 3D simulation, PoC verification, and fleet-wide vehicle automation.
+- **Contact**: atatech.ceo@gmail.com | +82-31-8055-8763 | https://ata-tech.co.kr/#contact
+
