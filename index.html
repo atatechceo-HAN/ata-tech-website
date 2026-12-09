@@ -412,17 +412,26 @@
             }
 
             .ref-side-col {
-                display: flex !important;
-                flex-direction: column !important;
+                position: relative !important;
                 width: 100% !important;
                 min-width: 320px !important;
-                height: 100% !important;
-                max-height: 100% !important;
+                min-height: 0 !important;
                 overflow: hidden !important;
                 box-sizing: border-box !important;
                 background-color: #0f172a !important;
                 border: 1px solid #1e293b !important;
                 border-radius: 1rem !important;
+            }
+
+            .ref-side-inner {
+                position: absolute !important;
+                inset: 0 !important;
+                display: flex !important;
+                flex-direction: column !important;
+                width: 100% !important;
+                height: 100% !important;
+                overflow: hidden !important;
+                box-sizing: border-box !important;
             }
 
             .ref-side-header,
@@ -440,6 +449,8 @@
                 display: flex !important;
                 flex-direction: column !important;
                 gap: 0.625rem !important;
+                scrollbar-width: thin !important;
+                scrollbar-color: #475569 #0f172a !important;
             }
         }
 
@@ -463,6 +474,7 @@
             }
 
             .ref-side-col {
+                position: relative !important;
                 display: flex !important;
                 flex-direction: column !important;
                 width: 100% !important;
@@ -476,6 +488,17 @@
                 border-radius: 1rem !important;
             }
 
+            .ref-side-inner {
+                position: static !important;
+                display: flex !important;
+                flex-direction: column !important;
+                width: 100% !important;
+                height: auto !important;
+                max-height: 520px !important;
+                overflow: hidden !important;
+                box-sizing: border-box !important;
+            }
+
             .ref-playlist-scroll {
                 max-height: 440px !important;
                 overflow-y: auto !important;
@@ -485,7 +508,27 @@
                 display: flex !important;
                 flex-direction: column !important;
                 gap: 0.625rem !important;
+                scrollbar-width: thin !important;
+                scrollbar-color: #475569 #0f172a !important;
             }
+        }
+
+        .ref-playlist-scroll::-webkit-scrollbar {
+            width: 6px !important;
+        }
+
+        .ref-playlist-scroll::-webkit-scrollbar-track {
+            background: #0f172a !important;
+            border-radius: 4px !important;
+        }
+
+        .ref-playlist-scroll::-webkit-scrollbar-thumb {
+            background: #475569 !important;
+            border-radius: 4px !important;
+        }
+
+        .ref-playlist-scroll::-webkit-scrollbar-thumb:hover {
+            background: #64748b !important;
         }
 
         .ref-main-stage {
