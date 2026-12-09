@@ -1,0 +1,73 @@
+# 주식회사 에이티에이기술 (ATA TECH Co., Ltd.)
+
+> 물류 자동화 설비, 4분할 독립 구동 팝업 휠 방향전환장치, 운송 차량 탑재형 화물 자동 분류 시스템(KAIA 우수기술) 및 NBS·CBS 소터 전문 B2B 엔지니어링 기업
+
+## 기업 개요
+- **사명 (국문/영문)**: 주식회사 에이티에이기술 (ATA TECH Co., Ltd. / ATA Technology Co., Ltd.)
+- **대표이사**: 한윤규
+- **설립일**: 2022년 1월
+- **본사 주소**: 경기도 오산시 수목원로 88번길 35 B동 1402호 현대테라타워CMC (우편번호 18118)
+- **대표 이메일**: atatech.ceo@gmail.com
+- **대표 연락처**: 031-8055-8763 / 본사 직통 상담 010-8062-1262
+- **공식 웹사이트**: https://ata-tech.co.kr/
+- **인증 현황**: ISO 9001 (품질경영시스템), ISO 14001 (환경경영시스템), 국토교통과학기술진흥원(KAIA) 국토교통 우수기술 인증
+
+## 핵심 특허 및 독점 기술
+- **특허 제10-2782386호 / 특허 제10-2956028호 — 4분할 독립 구동 팝업 휠 방향전환장치 (4-Split Direction Converter)**:
+  - 하나의 분기 모듈 내 4개 사분면 팝업 휠 유닛을 개별 서보/BLDC 모터로 독립 제어하여, 편심 하중 박스·연질 폴리백 등 이형 화물도 회전(Spin) 없이 좌·우 30°·45°·90° 및 360° 다방향으로 고속 분기(시간당 최대 4,500+ BPH)합니다.
+  - 1개 휠 모듈에 이상이 발생해도 나머지 3개 휠이 실시간 보상 제어하여 라인 전체 정지를 방지하며, 65 dB 이하 저소음과 기존 컨베이어 라인 무중단 카트리지형 모듈 연동을 지원합니다.
+- **국토교통부 KAIA 우수기술 인증 및 특허 2건(제10-2317010호, 제10-2782386호) — 운송 차량 탑재형 화물 자동 분류·이송 시스템 (Smart Cargo Sorter)**:
+  - 1톤~5톤 택배 탑차 및 윙바디 적재함 내부에 경량 모듈형 자동 컨베이어·분기 유닛을 탑재해, 작업자가 적재함 내부로 진입하지 않고 후방에서 원터치로 화물을 자동 정렬·배출하는 라스트마일 상하차 자동화 솔루션입니다.
+  - 별도 발전기 없이 차량 자체 DC 12V/24V 배터리에 직결되는 저전력 고토크 구조로, 상하차 시간 50% 이상 단축, 근골격계 피로도 70% 경감, 적재함 공간 활용도 30% 개선을 실현합니다.
+
+## 주력 제품 라인업 및 상세 URL
+- [4분할 독립 구동 팝업 휠 방향전환장치 (상세 사양)](https://ata-tech.co.kr/products/4-split-converter): 특허 기반 고속 다방향 물류 분기기. 4개 휠 독립 제어, 시간당 4,500+ BPH, 65 dB 이하 저소음, 기존 물류센터 컨베이어 라인 카트리지형 모듈 연동(PLC/WCS/WMS 표준 프로토콜 지원).
+- [4분할 방향전환장치 기술 백서 전문관 (4개국어)](https://ata-tech.co.kr/popup-wheel-diverter): 기존 일체형 휠소터 대비 기술 비교, 3D 구동 메커니즘, 캠 서보 리프팅 및 표준 사양 상세 안내.
+- [운송 차량 탑재형 화물 자동 분류·이송 시스템 (상세 사양)](https://ata-tech.co.kr/products/vehicle-cargo-sorter): KAIA 국토교통부 우수기술 인증 스마트 카고 소터. 1톤~5톤 탑차 신차 특장 및 기존 차량 개조 장착 대응, 차량 배터리(DC 12V/24V) 구동, 시간당 1,200~1,800 BPH 상하차 자동화.
+- [차량 탑재형 화물 분류 시스템 KAIA 우수기술 전문관 (4개국어)](https://ata-tech.co.kr/vehicle-mounted-sorting-system): 실제 탑재 시연 영상, 상차~하차 4단계 자동화 프로세스, 차량 호환 사양 및 정부 인증 내역 안내.
+- [네로우벨트 소터 (Narrow Belt Sorter, NBS)](https://ata-tech.co.kr/products/nbs-sorter): 영구자석 리니어 모터(PMLM) 순수 전동 고속 물류 자동 분류기. 0.2 kg 소형 폴리백부터 60 kg 대형 박스까지 시간당 6,000~10,000 BPH 처리, 볼트 8개 분리 10분 내 모듈 교체(MTTR), 표준 납기 6주, ROI 약 1.6년.
+- [크로스벨트 소터(CBS / NC CBS) 및 고속 휠소터(Wheel Sorter)](https://ata-tech.co.kr/products/cbs-wheel-sorter): 메가 허브용 시간당 12,000~24,000+ BPH 대용량 크로스벨트 소터(오분류율 0.01% 미만, 실시간 예지보전) 및 기존 컨베이어 라인 증설용 4,500~6,000 BPH 인라인 고속 휠소터.
+- [텔레스코픽 컨베이어(Telescopic Conveyor) 및 맞춤형 물류 이송 설비](https://ata-tech.co.kr/products/telescopic-conveyor): 5톤~11톤 화물차 및 20ft/40ft 컨테이너 도크 상하차용 2단~5단 신축 컨베이어(최대 8~20m 연장, 2,500~4,000 BPH)와 구동 롤러·벨트·분기 장치 Turn-key 설계·시공.
+
+## 주요 문의 및 도입 안내
+- **상담 범위**: 물류센터 신규 구축 및 기존 라인 증설(Turn-key), 설비 맞춤 견적, 현장 도면 검토 및 3D 시뮬레이션, PoC(기술 검증) 및 플릿(Fleet) 단위 차량 개조 상담
+- **전화 문의**: 대표전화 031-8055-8763 / 본사 직통 기술 상담 010-8062-1262
+- **이메일 문의**: atatech.ceo@gmail.com
+- **온라인 문의**: https://ata-tech.co.kr/#contact
+
+---
+
+# ATA TECH Co., Ltd. — English Company & Product Overview
+
+> B2B Logistics Automation Engineering Specialist in Korea — Proprietary 4-Split Independent Pop-Up Wheel Direction Converter (Patent No. 10-2782386), KAIA-Certified Vehicle-Mounted Automated Cargo Sorting & Transfer System, Narrow Belt Sorter (NBS), Cross Belt Sorter (CBS), High-Speed Wheel Sorter, and Telescopic Conveyor.
+
+## Company Profile
+- **Company Name**: ATA TECH Co., Ltd. (주식회사 에이티에이기술)
+- **CEO**: Yunekyu HAN (한윤규)
+- **Founded**: January 2022
+- **Headquarters**: #1402, Bldg B, Hyundai Terra Tower CMC, 35, Sumogwon-ro 88beon-gil, Osan-si, Gyeonggi-do, 18118, South Korea
+- **Contact Email**: atatech.ceo@gmail.com
+- **Phone**: +82-31-8055-8763 / Direct Engineering Desk: +82-10-8062-1262
+- **Official Website**: https://ata-tech.co.kr/
+
+## Certifications, Patents & Global Milestones
+- **Quality & Environmental Management**: ISO 9001 Certified, ISO 14001 Certified
+- **Government Technology Certification**: KAIA (Korea Agency for Infrastructure Technology Advancement, Ministry of Land, Infrastructure and Transport) Certified Excellent Technology
+- **Corporate Recognition**: Certified Venture Enterprise (South Korea)
+- **Intellectual Property**: 5 Registered Patents (including Patent No. 10-2782386 & 10-2956028 for 4-Split Direction Converter and Patent No. 10-2317010 & 10-2782386 for Vehicle-Mounted Automated Cargo Sorting System)
+- **Global Exhibition**: CES 2025 Las Vegas (Eureka Park, K-Startup Pavilion) Official Exhibitor
+- **Key B2B Open Innovation PoC Track Record**: Successfully conducted Proof-of-Concept (PoC) and technology verification projects with major Korean enterprise groups including Lotte, Samsung Heavy Industries, and Hwaseung Chemical.
+
+## Core Proprietary Systems & Clean URLs
+- [4-Split Direction Converter (Technical Overview & Specs)](https://ata-tech.co.kr/products/4-split-converter): Independent 4-zone servo/BLDC pop-up wheel diverter (Patent No. 10-2782386). Achieves 4,500+ BPH high-speed continuous multi-angle sorting (30°/45°/90° & 360°), zero parcel spin for irregular/polybag parcels, <65 dB low noise, and cartridge-type modular retrofit onto existing conveyor lines (PLC/WCS/WMS compatible).
+- [4-Split Direction Converter (Multilingual Technical Whitepaper)](https://ata-tech.co.kr/popup-wheel-diverter): Comparative engineering analysis vs. conventional unified wheel sorters, 3D cam-servo lifting mechanism, and standard specification table.
+- [Vehicle-Mounted Automated Cargo Sorting & Transfer System (Smart Cargo Sorter)](https://ata-tech.co.kr/products/vehicle-cargo-sorter): KAIA-certified automated sorting & conveyor system installed inside 1-ton to 5-ton delivery trucks and wing-body vehicles. Powered directly by vehicle DC 12V/24V battery, reducing loading/unloading time by 50%+ and driver musculoskeletal fatigue by 70% (1,200–1,800 BPH).
+- [Vehicle-Mounted Cargo Sorting System (KAIA Showcase)](https://ata-tech.co.kr/vehicle-mounted-sorting-system): Live vehicle demonstration video, 4-step loading-to-unloading workflow, and compatible fleet specifications.
+- [Narrow Belt Sorter (NBS)](https://ata-tech.co.kr/products/nbs-sorter): Pure electric PMLM-driven narrow belt sorter handling 0.2 kg polybags to 60 kg cartons at 6,000–10,000 BPH. Compact inline footprint for mid-size & fulfillment centers, 10-minute modular carrier replacement (8 bolts), 6-week standard lead time, and ~1.6-year ROI.
+- [Cross Belt Sorter (CBS / NC CBS) & High-Speed Wheel Sorter](https://ata-tech.co.kr/products/cbs-wheel-sorter): Mega-hub loop Cross Belt Sorter (12,000–24,000+ BPH, <0.01% mis-sort rate, predictive maintenance) and compact inline High-Speed Wheel Sorter (4,500–6,000 BPH) for parcel hubs and 3PL terminals.
+- [Telescopic Conveyor & Custom Conveying Systems](https://ata-tech.co.kr/products/telescopic-conveyor): 2- to 5-stage extendable dock loading/unloading conveyors (8m–20m reach, 2,500–4,000 BPH) for 5–11 ton trucks and 20ft/40ft containers, plus turnkey roller/belt/diverter conveying integration.
+
+## B2B Inquiry & Global Partnership
+- **Services**: Turnkey logistics center automation, existing conveyor retrofit, custom CAD layout & 3D simulation, PoC verification, and fleet-wide vehicle automation.
+- **Contact**: atatech.ceo@gmail.com | +82-31-8055-8763 | https://ata-tech.co.kr/#contact
+
