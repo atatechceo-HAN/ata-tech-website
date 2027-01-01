@@ -19,9 +19,35 @@
 }
 
 @layer base {
+  html,
   body {
     background-color: var(--ata-cool-gray);
     color: var(--ata-deep-navy);
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  td,
+  th,
+  dd,
+  dt,
+  blockquote,
+  figcaption {
+    word-break: keep-all;
+    overflow-wrap: break-word;
   }
 
   ::selection {
