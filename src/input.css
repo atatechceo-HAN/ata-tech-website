@@ -1,3 +1,73 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  /* 金 (60%) — Background, Whitespace & Dividers */
+  --ata-white: #FFFFFF;
+  --ata-cool-gray: #F8FAFC;
+  --ata-silver-gray: #E2E8F0;
+  --ata-slate: #64748B;
+
+  /* 水 (30%) — Main Brand & Trust */
+  --ata-deep-navy: #0F172A;
+  --ata-midnight-blue: #1E3A8A;
+
+  /* 火 (10%) — Conversion CTAs & Gold Line Accents */
+  --ata-burgundy: #9F1239;
+  --ata-amber-gold: #D97706;
+}
+
+@layer base {
+  body {
+    background-color: var(--ata-cool-gray);
+    color: var(--ata-deep-navy);
+  }
+
+  ::selection {
+    background-color: rgba(159, 18, 57, 0.16);
+    color: #0F172A;
+  }
+}
+
+/* Deep Navy Top Header (#0F172A) with Crisp White/Silver Nav Links & Gold Accent */
+#navbar {
+  background-color: #0F172A !important;
+  border-bottom: 1px solid rgba(217, 119, 6, 0.35) !important;
+  box-shadow: 0 6px 24px -8px rgba(15, 23, 42, 0.45) !important;
+}
+
+#navbar > div > nav > div > a {
+  color: #E2E8F0 !important;
+}
+
+#navbar > div > nav > div > a:hover {
+  color: #FBBF24 !important;
+}
+
+#navbar #lang-btn,
+#navbar #mobile-lang-btn,
+#navbar button[onclick="openIntegratedAdminHub()"] {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #E2E8F0 !important;
+  border-color: rgba(226, 232, 240, 0.22) !important;
+}
+
+#navbar #lang-btn:hover,
+#navbar #mobile-lang-btn:hover,
+#navbar button[onclick="openIntegratedAdminHub()"]:hover {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(217, 119, 6, 0.6) !important;
+}
+
+#navbar #lang-btn i,
+#navbar #mobile-lang-btn i,
+#navbar button[onclick="openIntegratedAdminHub()"] i {
+  color: #FBBF24 !important;
+}
+
+#navbar button[onclick="toggleMobileMenu()"],
+#navbar #mobile-menu-btn {
+  color: #FFFFFF !important;
+}

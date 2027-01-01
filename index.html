@@ -381,12 +381,12 @@
         /* [레퍼런스 미디어 시어터 전용 7:3 분할 및 좌우 높이 일치 정밀 그리드] */
         /* ======================================================== */
         .ref-theater-shell {
-            background-color: #020617 !important;
+            background-color: #14171E !important;
             color: #ffffff !important;
             border-radius: 1.5rem !important;
             padding: 1.25rem !important;
-            border: 1px solid #1e293b !important;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+            border: 1px solid #182C4E !important;
+            box-shadow: 0 25px 50px -12px rgba(13, 27, 50, 0.55) !important;
             width: 100% !important;
             box-sizing: border-box !important;
         }
@@ -589,7 +589,7 @@
             scroll-behavior: smooth;
 
             background-color: #F8FAFC;
-            color: #1E293B;
+            color: #0F172A;
 
         }
 
@@ -728,12 +728,12 @@
 
             min-height: 100vh;
 
-            padding-top: 100px;
+            padding-top: 128px;
 
             padding-bottom: 80px;
 
             background-color: #F8FAFC;
-            color: #1E293B;
+            color: #0F172A;
 
         }
 
@@ -784,7 +784,7 @@
         }
 
         #navbar {
-            background-color: #FFFFFF !important;
+            background-color: #0F172A !important;
         }
 
         /* Mobile responsiveness and typography contrast optimization */
@@ -841,9 +841,9 @@
 
         #notice-modal-body div[class*="from-[#0F1E36]"],
         #notice-modal-body div[class*="bg-slate-900"] {
-            background: linear-gradient(135deg, #f0fdf4 0%, #e0f2fe 50%, #ffffff 100%) !important;
-            border: 1px solid #bae6fd !important;
-            color: #0f172a !important;
+            background: linear-gradient(135deg, #FBF8F2 0%, #F4ECE0 50%, #FFFFFF 100%) !important;
+            border: 1px solid #E6D5B8 !important;
+            color: #0D1B32 !important;
         }
 
         #notice-modal-body div[class*="from-[#0F1E36]"] *,
@@ -1041,20 +1041,21 @@
                 touch-action: manipulation !important;
             }
 
-            /* 모바일 헤더 로고 크기 고정 및 찌그러짐/숨김 완벽 방지 */
+            /* 모바일 헤더 로고 크기 고정 및 찌그러짐/숨김 완벽 방지 (1.6배 확대 반영) */
             #navbar .header-logo-container {
                 flex-shrink: 0 !important;
-                min-width: 120px !important;
+                min-width: 140px !important;
                 display: flex !important;
                 align-items: center !important;
+                gap: 0.5rem !important;
                 z-index: 10001 !important;
             }
 
             #navbar .header-logo-img {
-                height: 44px !important;
-                max-height: 48px !important;
+                height: 64px !important;
+                max-height: 70px !important;
                 width: auto !important;
-                max-width: 155px !important;
+                max-width: 180px !important;
                 object-fit: contain !important;
                 display: block !important;
                 filter: drop-shadow(0 1px 3px rgba(15, 44, 89, 0.12)) !important;
@@ -1132,7 +1133,8 @@
             right: 0 !important;
             width: 100% !important;
             z-index: 9999 !important;
-            background-color: #FFFFFF !important;
+            background-color: #0F172A !important;
+            border-bottom: 1px solid rgba(217, 119, 6, 0.35) !important;
         }
 
         #navbar-header-bar {
@@ -1441,27 +1443,31 @@
     <!-- HEADER NAVIGATION -->
 
     <header id="navbar"
-        class="fixed w-full top-0 z-[9999] transition-all duration-300 bg-white text-slate-800 border-b border-slate-200 shadow-sm">
+        class="fixed w-full top-0 z-[9999] transition-all duration-300 bg-[#0F172A] text-[#E2E8F0] border-b border-[#D97706]/35 shadow-md">
 
-        <!-- 헤더 상단 콘텐츠 바 (데스크톱 네비게이션 1줄 고정을 위해 max-w-[1680px]로 확장, 좌우 반응형 패딩 적용) -->
+        <!-- 헤더 상단 콘텐츠 바 (데스크톱 네비게이션 1줄 고정을 위해 max-w-[1680px]로 확장, 로고 1.6배 확대에 맞춰 높이 조정) -->
         <div id="navbar-header-bar"
-            class="relative z-[10000] max-w-[1680px] w-full mx-auto px-3 sm:px-5 lg:px-6 xl:px-8 h-20 flex items-center justify-between gap-2 lg:gap-3 xl:gap-5">
+            class="relative z-[10000] max-w-[1680px] w-full mx-auto px-3 sm:px-5 lg:px-6 xl:px-8 h-24 xl:h-[112px] flex items-center justify-between gap-2 lg:gap-3 xl:gap-4">
 
-            <!-- 로고 영역 -->
+            <!-- 로고 및 상호 영역 (로고 1.6배 확대 + 우측 (주)에이티에이기술 상호) -->
 
-            <div class="header-logo-container flex items-center cursor-pointer shrink-0 min-w-[100px] xl:min-w-[120px]"
+            <div class="header-logo-container flex items-center gap-2.5 sm:gap-3 cursor-pointer shrink-0 group"
                 onclick="navigate('main'); return false;">
 
                 <img src="Logo - 001.png" alt="ATA Technology"
-                    class="header-logo-img h-11 sm:h-12 md:h-13 lg:h-12 xl:h-14 2xl:h-16 bg-white px-2 sm:px-2.5 py-1 rounded-lg shadow-sm object-contain transition-transform hover:scale-105 shrink-0"
+                    class="header-logo-img h-[70px] sm:h-[76px] xl:h-[90px] 2xl:h-[96px] bg-white px-2.5 sm:px-3 py-1.5 rounded-xl shadow-md border border-[#E2E8F0] object-contain transition-transform group-hover:scale-105 shrink-0"
                     onerror="if(!this.dataset.triedEnc){this.dataset.triedEnc='1';this.src='Logo%20-%20001.png';}else if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='Logo - 001.jpg';}else if(!this.dataset.triedJpgEnc){this.dataset.triedJpgEnc='1';this.src='Logo%20-%20001.jpg';}else{this.onerror=null;if(typeof this.removeAttribute==='function')this.removeAttribute('onerror');this.src='Logo - 001.jpg';}">
+
+                <span class="header-company-name text-transparent bg-clip-text bg-gradient-to-r from-[#FEF3C7] via-[#FBBF24] to-[#D97706] font-extrabold tracking-tight text-sm sm:text-base xl:text-lg 2xl:text-xl whitespace-nowrap leading-none drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]">
+                    (주)에이티에이기술
+                </span>
 
             </div>
 
 
 
             <nav
-                class="hidden xl:flex items-center space-x-2 xl:space-x-3.5 2xl:space-x-5 text-[12.5px] xl:text-[13.5px] 2xl:text-sm font-semibold h-full text-slate-700 whitespace-nowrap shrink-0">
+                class="hidden xl:flex items-center space-x-2 xl:space-x-3 2xl:space-x-4 text-[12px] xl:text-[13px] 2xl:text-sm font-semibold h-full text-slate-700 whitespace-nowrap shrink-0">
 
                 <!-- 1. ABOUT US -->
 
@@ -1834,9 +1840,9 @@
                 </div>
 
                 <button onclick="openConsultModal()"
-                    class="desktop-header-util-btn bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-500 text-white font-bold text-xs uppercase px-3 xl:px-4 py-2 xl:py-2.5 rounded-full shadow-md shadow-blue-500/20 transition-all duration-200 transform hover:scale-105 active:scale-95 flex items-center gap-1.5 border border-blue-400/30 whitespace-nowrap shrink-0">
+                    class="desktop-header-util-btn bg-[#9F1239] hover:bg-[#881337] text-white font-bold text-xs uppercase px-3 xl:px-4 py-2 xl:py-2.5 rounded-full shadow-md shadow-[#9F1239]/35 transition-all duration-200 transform hover:scale-105 active:scale-95 flex items-center gap-1.5 border border-[#D97706]/55 whitespace-nowrap shrink-0">
 
-                    <i class="fa-solid fa-headset text-xs"></i>
+                    <i class="fa-solid fa-headset text-xs text-[#FDE68A]"></i>
 
                     <span data-i18n="btn_consult" class="whitespace-nowrap">도입 상담</span>
 
@@ -2291,7 +2297,7 @@
 
                 </video>
 
-                <div class="absolute inset-0 bg-gradient-to-r from-[#0F2C59]/80 to-black/40 pointer-events-none"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-[#0F172A]/90 via-[#1E3A8A]/65 to-[#0F172A]/75 pointer-events-none"></div>
 
             </div>
 
@@ -2302,7 +2308,7 @@
             </div>
             <div class="relative z-10 text-center px-4 fade-in">
 
-                <div class="inline-block bg-white/90 backdrop-blur-md text-blue-700 px-6 py-2 rounded-full font-bold text-lg md:text-xl mb-6 shadow-lg border border-blue-200/80 transform transition hover:scale-105 cursor-default"
+                <div class="inline-block bg-white/95 backdrop-blur-md text-[#0F172A] px-6 py-2 rounded-full font-bold text-lg md:text-xl mb-6 shadow-lg border border-[#D97706]/60 transform transition hover:scale-105 cursor-default"
                     data-i18n="hero_badge">
 
                     🚀 라스트마일 _ 배송의 완전 자동화 실현
@@ -2311,21 +2317,21 @@
 
 
 
-                <p class="text-slate-200 font-semibold tracking-widest text-sm md:text-base mb-4 uppercase"
+                <p class="text-[#FBBF24] font-semibold tracking-widest text-sm md:text-base mb-4 uppercase"
                     data-i18n="hero_sub">Always Transforming Automation</p>
 
-                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight drop-shadow-lg text-center"
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-snug drop-shadow-lg text-center"
                     data-i18n="hero_title">
 
-                    물류 자동화 설비·스마트 분류 전문 기업,<br>
+                    <span class="inline-block text-[2.45rem] sm:text-5xl md:text-[4.25rem] lg:text-[4.5rem] leading-tight">물류 자동화 설비·스마트 분류 전문 기업</span><br>
 
                     <span
-                        class="inline-block text-transparent bg-clip-text bg-gradient-to-r from-[#00A8CC] to-[#4db8ff] drop-shadow-md">주식회사
+                        class="inline-block mt-3 md:mt-4 text-transparent bg-clip-text bg-gradient-to-r from-[#FDE68A] via-[#F59E0B] to-[#D97706] drop-shadow-md">주식회사
                         에이티에이기술</span>
 
                 </h1>
 
-                <p class="text-lg md:text-2xl text-slate-200 font-light drop-shadow" data-i18n="hero_desc">
+                <p class="text-lg md:text-2xl text-[#E2E8F0] font-light drop-shadow" data-i18n="hero_desc">
 
                     물류에 대한 고객 이상을 실현합니다.
 
@@ -2335,19 +2341,19 @@
 
                     <button type="button" id="hero-btn-consult" onclick="openConsultModal()"
                         style="touch-action: manipulation;"
-                        class="bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold px-7 py-3.5 rounded-full shadow-xl shadow-cyan-500/25 transition-all transform hover:scale-105 active:scale-95 flex items-center gap-2.5 text-base border border-cyan-400/30 cursor-pointer">
+                        class="bg-gradient-to-r from-[#9F1239] to-[#881337] hover:from-[#BE123C] hover:to-[#9F1239] text-white font-bold px-7 py-3.5 rounded-full shadow-xl shadow-[#9F1239]/40 transition-all transform hover:scale-105 active:scale-95 flex items-center gap-2.5 text-base border border-[#D97706]/55 cursor-pointer">
 
                         <span data-i18n="hero_btn_consult" class="pointer-events-none flex items-center"><i
-                                class="fa-solid fa-headset mr-1.5 pointer-events-none"></i>도입 상담</span>
+                                class="fa-solid fa-headset mr-1.5 pointer-events-none text-[#FDE68A]"></i>도입 상담</span>
 
                     </button>
 
                     <button type="button" id="hero-btn-explore" onclick="navigate('solutions')"
                         style="touch-action: manipulation;"
-                        class="bg-white/95 hover:bg-white text-slate-800 font-semibold px-6 py-3.5 rounded-full border border-slate-200 shadow-md backdrop-blur-sm transition-all transform hover:scale-105 active:scale-95 flex items-center gap-2 text-base cursor-pointer">
+                        class="bg-white/95 hover:bg-white text-[#0F172A] font-semibold px-6 py-3.5 rounded-full border border-[#E2E8F0] hover:border-[#D97706] shadow-md backdrop-blur-sm transition-all transform hover:scale-105 active:scale-95 flex items-center gap-2 text-base cursor-pointer">
 
                         <span data-i18n="hero_btn_explore" class="pointer-events-none flex items-center">솔루션 살펴보기 <i
-                                class="fa-solid fa-arrow-right text-xs ml-1 pointer-events-none"></i></span>
+                                class="fa-solid fa-arrow-right text-xs ml-1 pointer-events-none text-[#9F1239]"></i></span>
 
                     </button>
 
@@ -2486,50 +2492,50 @@
 
             <!-- 비전 (ATA-TECH 맞춤형 엔터프라이즈 비전 & 4대 핵심가치 섹션) -->
             <section id="about-vision" class="py-20 sm:py-24 bg-white border-b border-slate-200/80 text-slate-700 relative overflow-hidden"
-                style="background-image:radial-gradient(rgba(14,165,233,0.09) 1px, transparent 1px); background-size:24px 24px;">
+                style="background-image:radial-gradient(rgba(30,58,138,0.07) 1px, transparent 1px); background-size:24px 24px;">
 
                 <div class="max-w-7xl mx-auto px-6 text-center fade-in relative z-10">
 
-                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-700 text-xs font-bold tracking-widest uppercase mb-3">
-                        <i class="fa-solid fa-compass text-sky-600"></i> VISION · ALWAYS TRANSFORMING AUTOMATION
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#EFF4FF] border border-[#BFCEF8] text-[#1E3A8A] text-xs font-bold tracking-widest uppercase mb-3">
+                        <i class="fa-solid fa-compass text-[#D97706]"></i> VISION · ALWAYS TRANSFORMING AUTOMATION
                     </span>
 
-                    <h3 class="text-3xl md:text-4xl font-extrabold mb-3 text-slate-900 tracking-tight" data-i18n="vis_heading">
+                    <h3 class="text-3xl md:text-4xl font-extrabold mb-3 text-[#0F172A] tracking-tight" data-i18n="vis_heading">
                         Connect all things in the world
                     </h3>
 
-                    <p class="text-slate-500 text-sm md:text-base font-medium max-w-2xl mx-auto mb-10" data-i18n="vis_lead">
+                    <p class="text-[#64748B] text-sm md:text-base font-medium max-w-2xl mx-auto mb-10" data-i18n="vis_lead">
                         우리가 하는 모든 것의 중심엔 언제나 사람이 있습니다.
                     </p>
 
                     <!-- ATA-TECH 비전 핵심 선언 & 실증 지표 배너 -->
                     <div class="max-w-6xl mx-auto mb-10 rounded-3xl p-6 sm:p-8 text-left flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-6"
-                        style="background:linear-gradient(135deg, #f8fbff 0%, #eef6ff 60%, #e6f4ff 100%); border:1px solid #bae6fd; box-shadow:0 14px 36px rgba(14,165,233,0.08);">
+                        style="background:linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 65%, #EFF4FF 100%); border:1px solid #E2E8F0; border-left:4px solid #D97706; box-shadow:0 14px 36px rgba(15,23,42,0.05);">
                         <div class="flex-1 min-w-0">
-                            <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-wider uppercase mb-2" style="color:#0284c7;">
-                                <span class="w-2 h-2 rounded-full bg-sky-500"></span>
+                            <div class="inline-flex items-center gap-2 text-xs font-extrabold tracking-wider uppercase mb-2" style="color:#1E3A8A;">
+                                <span class="w-2 h-2 rounded-full" style="background:#D97706;"></span>
                                 <span>HUMAN-CENTERED SMART LOGISTICS</span>
                             </div>
-                            <h4 class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug mb-2">
+                            <h4 class="text-xl sm:text-2xl font-extrabold text-[#0F172A] leading-snug mb-2">
                                 사람의 부담은 덜고, 물류의 연결은 완벽하게.
                             </h4>
-                            <p class="text-sm text-slate-600 leading-relaxed break-keep">
+                            <p class="text-sm text-[#64748B] leading-relaxed break-keep">
                                 특허 4분할 방향전환장치와 차량 탑재형 화물분류 시스템, 고속 소터 및 WCS 통합 제어 기술로
                                 대형 물류 허브부터 라스트마일 배송 현장까지 안전하고 끊김 없는 자동화 생태계를 완성합니다.
                             </p>
                         </div>
                         <div class="shrink-0" style="display:grid; grid-template-columns:repeat(3, minmax(104px, 1fr)); gap:12px;">
-                            <div class="rounded-2xl px-4 py-3.5 text-center" style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 12px rgba(2,132,199,0.06);">
-                                <div class="text-lg sm:text-xl font-black" style="color:#0284c7;">16+</div>
-                                <div class="text-xs font-bold text-slate-500 mt-0.5 whitespace-nowrap">특허·인증</div>
+                            <div class="rounded-2xl px-4 py-3.5 text-center" style="background:#ffffff; border:1px solid #E2E8F0; box-shadow:0 4px 12px rgba(15,23,42,0.04);">
+                                <div class="text-lg sm:text-xl font-black" style="color:#0F172A;">16+</div>
+                                <div class="text-xs font-bold text-[#64748B] mt-0.5 whitespace-nowrap">특허·인증</div>
                             </div>
-                            <div class="rounded-2xl px-4 py-3.5 text-center" style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 12px rgba(2,132,199,0.06);">
-                                <div class="text-lg sm:text-xl font-black" style="color:#0284c7;">670+</div>
-                                <div class="text-xs font-bold text-slate-500 mt-0.5 whitespace-nowrap">글로벌 구축</div>
+                            <div class="rounded-2xl px-4 py-3.5 text-center" style="background:#ffffff; border:1px solid #E2E8F0; box-shadow:0 4px 12px rgba(15,23,42,0.04);">
+                                <div class="text-lg sm:text-xl font-black" style="color:#1E3A8A;">670+</div>
+                                <div class="text-xs font-bold text-[#64748B] mt-0.5 whitespace-nowrap">글로벌 구축</div>
                             </div>
-                            <div class="rounded-2xl px-4 py-3.5 text-center" style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 12px rgba(2,132,199,0.06);">
-                                <div class="text-lg sm:text-xl font-black" style="color:#0284c7;">&lt;0.01%</div>
-                                <div class="text-xs font-bold text-slate-500 mt-0.5 whitespace-nowrap">초정밀 오분류</div>
+                            <div class="rounded-2xl px-4 py-3.5 text-center" style="background:#ffffff; border:1px solid #E2E8F0; box-shadow:0 4px 12px rgba(15,23,42,0.04);">
+                                <div class="text-lg sm:text-xl font-black" style="color:#D97706;">&lt;0.01%</div>
+                                <div class="text-xs font-bold text-[#64748B] mt-0.5 whitespace-nowrap">초정밀 오분류</div>
                             </div>
                         </div>
                     </div>
@@ -2539,96 +2545,96 @@
 
                         <!-- 01 TRUST -->
                         <div class="relative rounded-2xl p-6 text-left flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 overflow-hidden"
-                            style="background:#ffffff; border:1px solid #e2e8f0; box-shadow:0 8px 24px rgba(15,23,42,0.04);">
-                            <div class="absolute top-0 left-0 right-0 h-1" style="background:linear-gradient(90deg,#0284c7,#38bdf8);"></div>
+                            style="background:#ffffff; border:1px solid #E2E8F0; box-shadow:0 8px 24px rgba(15,23,42,0.04);">
+                            <div class="absolute top-0 left-0 right-0 h-1" style="background:linear-gradient(90deg,#0F172A,#1E3A8A);"></div>
                             <div>
                                 <div class="flex items-start justify-between mb-5">
                                     <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl"
-                                        style="background:linear-gradient(135deg,#e0f2fe,#dbeafe); color:#0284c7;">
+                                        style="background:#EFF4FF; color:#1E3A8A;">
                                         <i class="fa-solid fa-handshake"></i>
                                     </div>
-                                    <span class="text-2xl font-black tracking-tighter" style="color:#e2e8f0;">01</span>
+                                    <span class="text-2xl font-black tracking-tighter" style="color:#E2E8F0;">01</span>
                                 </div>
-                                <div class="text-[11px] font-bold tracking-wider uppercase mb-1" style="color:#0284c7;">신뢰 경영</div>
-                                <h4 class="text-xl font-extrabold text-slate-900 mb-3">TRUST</h4>
-                                <p class="text-slate-600 text-sm break-keep leading-relaxed" data-i18n="vis_trust_desc">
+                                <div class="text-[11px] font-bold tracking-wider uppercase mb-1" style="color:#1E3A8A;">신뢰 경영</div>
+                                <h4 class="text-xl font-extrabold text-[#0F172A] mb-3">TRUST</h4>
+                                <p class="text-[#64748B] text-sm break-keep leading-relaxed" data-i18n="vis_trust_desc">
                                     신뢰를 최우선으로 정직한 기술을 실현하는 기업으로 고객만족에 믿음과 책임감을 더하겠습니다.
                                 </p>
                             </div>
-                            <div class="mt-5 pt-3.5 text-xs font-bold flex items-center gap-1.5" style="border-top:1px solid #f1f5f9; color:#0369a1;">
-                                <i class="fa-solid fa-circle-check text-sky-500"></i>
+                            <div class="mt-5 pt-3.5 text-xs font-bold flex items-center gap-1.5" style="border-top:1px solid #F1F5F9; color:#0F172A;">
+                                <i class="fa-solid fa-circle-check" style="color:#D97706;"></i>
                                 <span>ISO 9001·14001 무결점 품질</span>
                             </div>
                         </div>
 
                         <!-- 02 INNOVATION -->
                         <div class="relative rounded-2xl p-6 text-left flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 overflow-hidden"
-                            style="background:#ffffff; border:1px solid #e2e8f0; box-shadow:0 8px 24px rgba(15,23,42,0.04);">
-                            <div class="absolute top-0 left-0 right-0 h-1" style="background:linear-gradient(90deg,#0ea5e9,#22d3ee);"></div>
+                            style="background:#ffffff; border:1px solid #E2E8F0; box-shadow:0 8px 24px rgba(15,23,42,0.04);">
+                            <div class="absolute top-0 left-0 right-0 h-1" style="background:linear-gradient(90deg,#1E3A8A,#D97706);"></div>
                             <div>
                                 <div class="flex items-start justify-between mb-5">
                                     <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl"
-                                        style="background:linear-gradient(135deg,#cffafe,#e0f2fe); color:#0284c7;">
+                                        style="background:#EFF4FF; color:#1E3A8A;">
                                         <i class="fa-solid fa-microchip"></i>
                                     </div>
-                                    <span class="text-2xl font-black tracking-tighter" style="color:#e2e8f0;">02</span>
+                                    <span class="text-2xl font-black tracking-tighter" style="color:#E2E8F0;">02</span>
                                 </div>
-                                <div class="text-[11px] font-bold tracking-wider uppercase mb-1" style="color:#0284c7;">기술 혁신</div>
-                                <h4 class="text-xl font-extrabold text-slate-900 mb-3">INNOVATION</h4>
-                                <p class="text-slate-600 text-sm break-keep leading-relaxed" data-i18n="vis_innov_desc">
+                                <div class="text-[11px] font-bold tracking-wider uppercase mb-1" style="color:#1E3A8A;">기술 혁신</div>
+                                <h4 class="text-xl font-extrabold text-[#0F172A] mb-3">INNOVATION</h4>
+                                <p class="text-[#64748B] text-sm break-keep leading-relaxed" data-i18n="vis_innov_desc">
                                     고객이 원하는 최적의 솔루션과 자체 보유 기술력으로 끊임없는 소프트웨어 연구개발이 이루어지고 있습니다.
                                 </p>
                             </div>
-                            <div class="mt-5 pt-3.5 text-xs font-bold flex items-center gap-1.5" style="border-top:1px solid #f1f5f9; color:#0369a1;">
-                                <i class="fa-solid fa-circle-check text-sky-500"></i>
+                            <div class="mt-5 pt-3.5 text-xs font-bold flex items-center gap-1.5" style="border-top:1px solid #F1F5F9; color:#0F172A;">
+                                <i class="fa-solid fa-circle-check" style="color:#D97706;"></i>
                                 <span>특허 4분할 분기기 · 자체 WCS</span>
                             </div>
                         </div>
 
                         <!-- 03 EXPERT -->
                         <div class="relative rounded-2xl p-6 text-left flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 overflow-hidden"
-                            style="background:#ffffff; border:1px solid #e2e8f0; box-shadow:0 8px 24px rgba(15,23,42,0.04);">
-                            <div class="absolute top-0 left-0 right-0 h-1" style="background:linear-gradient(90deg,#2563eb,#38bdf8);"></div>
+                            style="background:#ffffff; border:1px solid #E2E8F0; box-shadow:0 8px 24px rgba(15,23,42,0.04);">
+                            <div class="absolute top-0 left-0 right-0 h-1" style="background:linear-gradient(90deg,#0F172A,#1E3A8A);"></div>
                             <div>
                                 <div class="flex items-start justify-between mb-5">
                                     <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl"
-                                        style="background:linear-gradient(135deg,#dbeafe,#e0f2fe); color:#2563eb;">
+                                        style="background:#EFF4FF; color:#1E3A8A;">
                                         <i class="fa-solid fa-chart-line"></i>
                                     </div>
-                                    <span class="text-2xl font-black tracking-tighter" style="color:#e2e8f0;">03</span>
+                                    <span class="text-2xl font-black tracking-tighter" style="color:#E2E8F0;">03</span>
                                 </div>
-                                <div class="text-[11px] font-bold tracking-wider uppercase mb-1" style="color:#2563eb;">물류 전문성</div>
-                                <h4 class="text-xl font-extrabold text-slate-900 mb-3">EXPERT</h4>
-                                <p class="text-slate-600 text-sm break-keep leading-relaxed">
+                                <div class="text-[11px] font-bold tracking-wider uppercase mb-1" style="color:#1E3A8A;">물류 전문성</div>
+                                <h4 class="text-xl font-extrabold text-[#0F172A] mb-3">EXPERT</h4>
+                                <p class="text-[#64748B] text-sm break-keep leading-relaxed">
                                     지속적인 연구개발로 현장에 최적화된 스마트 물류 솔루션을 설계·구축하는 전문기업으로 성장하겠습니다.
                                 </p>
                             </div>
-                            <div class="mt-5 pt-3.5 text-xs font-bold flex items-center gap-1.5" style="border-top:1px solid #f1f5f9; color:#1d4ed8;">
-                                <i class="fa-solid fa-circle-check text-blue-500"></i>
+                            <div class="mt-5 pt-3.5 text-xs font-bold flex items-center gap-1.5" style="border-top:1px solid #F1F5F9; color:#0F172A;">
+                                <i class="fa-solid fa-circle-check" style="color:#D97706;"></i>
                                 <span>설계·양산·시공 원스톱 구축</span>
                             </div>
                         </div>
 
                         <!-- 04 CHALLENGE -->
                         <div class="relative rounded-2xl p-6 text-left flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 overflow-hidden"
-                            style="background:#ffffff; border:1px solid #e2e8f0; box-shadow:0 8px 24px rgba(15,23,42,0.04);">
-                            <div class="absolute top-0 left-0 right-0 h-1" style="background:linear-gradient(90deg,#0891b2,#0ea5e9);"></div>
+                            style="background:#ffffff; border:1px solid #E2E8F0; box-shadow:0 8px 24px rgba(15,23,42,0.04);">
+                            <div class="absolute top-0 left-0 right-0 h-1" style="background:linear-gradient(90deg,#D97706,#9F1239);"></div>
                             <div>
                                 <div class="flex items-start justify-between mb-5">
                                     <div class="w-12 h-12 rounded-xl flex items-center justify-center text-xl"
-                                        style="background:linear-gradient(135deg,#e0f2fe,#cffafe); color:#0891b2;">
+                                        style="background:#FFFBEB; color:#D97706;">
                                         <i class="fa-solid fa-bolt"></i>
                                     </div>
-                                    <span class="text-2xl font-black tracking-tighter" style="color:#e2e8f0;">04</span>
+                                    <span class="text-2xl font-black tracking-tighter" style="color:#E2E8F0;">04</span>
                                 </div>
-                                <div class="text-[11px] font-bold tracking-wider uppercase mb-1" style="color:#0891b2;">끊임없는 도전</div>
-                                <h4 class="text-xl font-extrabold text-slate-900 mb-3">CHALLENGE</h4>
-                                <p class="text-slate-600 text-sm break-keep leading-relaxed">
+                                <div class="text-[11px] font-bold tracking-wider uppercase mb-1" style="color:#D97706;">끊임없는 도전</div>
+                                <h4 class="text-xl font-extrabold text-[#0F172A] mb-3">CHALLENGE</h4>
+                                <p class="text-[#64748B] text-sm break-keep leading-relaxed">
                                     급변하는 스마트 물류 및 라스트마일 자동화 환경에 유연하게 대응하며 새로운 기준에 과감히 도전하겠습니다.
                                 </p>
                             </div>
-                            <div class="mt-5 pt-3.5 text-xs font-bold flex items-center gap-1.5" style="border-top:1px solid #f1f5f9; color:#0e7490;">
-                                <i class="fa-solid fa-circle-check text-cyan-500"></i>
+                            <div class="mt-5 pt-3.5 text-xs font-bold flex items-center gap-1.5" style="border-top:1px solid #F1F5F9; color:#0F172A;">
+                                <i class="fa-solid fa-circle-check" style="color:#9F1239;"></i>
                                 <span>KAIA 우수기술 · 라스트마일 혁신</span>
                             </div>
                         </div>
@@ -2641,83 +2647,83 @@
 
 
 
-            <!-- 핵심 기술 개요 (밝은 톤 3D 아키텍처 + 6대 핵심 기술 단일 통합 뷰) -->
-            <section id="about-core-tech" class="py-16 sm:py-20 bg-[#F8FAFC] border-b border-slate-200/80 text-slate-700">
-                <div class="max-w-7xl mx-auto px-6 text-center fade-in">
+            <!-- 핵심 기술 개요 (프리미엄 다크 네이비 + 실버/화이트 텍스트 + 앰버 골드 라인 포인트) -->
+            <section id="about-core-tech" class="py-16 sm:py-20 bg-[#0F172A] border-t-2 border-b-2 border-[#D97706]/50 text-[#E2E8F0] relative overflow-hidden">
+                <div class="max-w-7xl mx-auto px-6 text-center fade-in relative z-10">
                     <span
-                        class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold tracking-widest uppercase mb-3">
-                        <i class="fa-solid fa-microchip text-blue-600"></i> CORE TECHNOLOGY
+                        class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#D97706]/15 border border-[#D97706]/50 text-[#FBBF24] text-xs font-bold tracking-widest uppercase mb-3">
+                        <i class="fa-solid fa-microchip text-[#FBBF24]"></i> CORE TECHNOLOGY
                     </span>
-                    <h3 class="text-3xl md:text-4xl font-extrabold mb-3 text-slate-900 tracking-tight"
+                    <h3 class="text-3xl md:text-4xl font-extrabold mb-3 text-white tracking-tight"
                         data-i18n="tech_title">
                         핵심 기술 개요
                     </h3>
-                    <p class="text-slate-600 max-w-2xl mx-auto mb-8 text-sm md:text-base leading-relaxed font-medium"
+                    <p class="text-[#CBD5E1] max-w-2xl mx-auto mb-8 text-sm md:text-base leading-relaxed font-medium"
                         data-i18n="tech_lead">
                         에이티에이기술만의 독자적인 하드웨어 및 소프트웨어 융합 핵심 기술 메커니즘입니다.
                     </p>
 
                     <!-- 통합 단일 3D 아키텍처 & 6대 핵심 기술 오와열 카드 -->
                     <div class="max-w-6xl mx-auto rounded-3xl p-5 sm:p-7 md:p-8 relative overflow-hidden"
-                        style="background:linear-gradient(180deg, #ffffff 0%, #f1f7ff 100%); border:1px solid #dbeafe; box-shadow:0 20px 50px rgba(14,165,233,0.10);">
+                        style="background:linear-gradient(180deg, #131F3A 0%, #0F172A 100%); border:1px solid rgba(217,119,6,0.45); box-shadow:0 24px 60px rgba(2,6,23,0.6);">
                         <!-- 상단 배지 바 -->
                         <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4"
-                            style="border-bottom:1px solid #e2e8f0;">
+                            style="border-bottom:1px solid rgba(217,119,6,0.3);">
                             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wider"
-                                style="background:#f0f9ff; border:1px solid #bae6fd; color:#0369a1;">
-                                <span class="w-2 h-2 rounded-full bg-sky-500 animate-pulse"></span>
+                                style="background:rgba(217,119,6,0.14); border:1px solid rgba(217,119,6,0.45); color:#FBBF24;">
+                                <span class="w-2 h-2 rounded-full bg-[#F59E0B] animate-pulse"></span>
                                 <span>3D ARCHITECTURE MECHANISM</span>
                             </div>
-                            <div class="inline-flex items-center gap-2 text-xs font-bold" style="color:#0f172a;">
-                                <span style="color:#0284c7;">CORE Technology</span>
-                                <span style="color:#cbd5e1;">|</span>
-                                <span style="color:#475569;">하드웨어 · 소프트웨어 융합 메커니즘</span>
+                            <div class="inline-flex items-center gap-2 text-xs font-bold" style="color:#E2E8F0;">
+                                <span style="color:#FBBF24;">CORE Technology</span>
+                                <span style="color:rgba(226,232,240,0.35);">|</span>
+                                <span style="color:#CBD5E1;">하드웨어 · 소프트웨어 융합 메커니즘</span>
                             </div>
                         </div>
 
-                        <!-- 좌 3셀 · 중앙 밝은 3D 아키텍처 · 우 3셀 (오와열 대칭 통합) -->
+                        <!-- 좌 3셀 · 중앙 3D 아키텍처 · 우 3셀 (오와열 대칭 통합) -->
                         <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
                             <!-- 좌측 3개 셀 (01, 02, 03) -->
                             <div class="lg:col-span-3 flex flex-col justify-between gap-4">
-                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-blue-400 hover:shadow-md transition-all"
-                                    style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 14px rgba(14,165,233,0.06);">
+                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-[#D97706] transition-all"
+                                    style="background:rgba(30,58,138,0.22); border:1px solid rgba(226,232,240,0.16); border-left:3px solid #D97706;">
                                     <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 text-lg"
-                                        style="background:linear-gradient(135deg,#e0f2fe,#dbeafe); color:#0284c7;">
+                                        style="background:rgba(217,119,6,0.16); color:#FBBF24; border:1px solid rgba(217,119,6,0.35);">
                                         <i class="fa-solid fa-shield-halved"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#0284c7;">01</span>
-                                        <h4 class="text-sm font-extrabold leading-snug text-slate-900" data-i18n="tech_card_3">차별화된 공정 및 설비<br>지식재산권 확보</h4>
+                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#FBBF24;">01</span>
+                                        <h4 class="text-sm font-extrabold leading-snug text-white" data-i18n="tech_card_3">차별화된 공정 및 설비<br>지식재산권 확보</h4>
                                     </div>
                                 </div>
-                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-blue-400 hover:shadow-md transition-all"
-                                    style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 14px rgba(14,165,233,0.06);">
+                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-[#D97706] transition-all"
+                                    style="background:rgba(30,58,138,0.22); border:1px solid rgba(226,232,240,0.16); border-left:3px solid #D97706;">
                                     <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 text-lg"
-                                        style="background:linear-gradient(135deg,#e0f2fe,#dbeafe); color:#0284c7;">
+                                        style="background:rgba(217,119,6,0.16); color:#FBBF24; border:1px solid rgba(217,119,6,0.35);">
                                         <i class="fa-solid fa-microchip"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#0284c7;">02</span>
-                                        <h4 class="text-sm font-extrabold leading-snug text-slate-900" data-i18n="tech_card_2">최고의 H/W 설계<br>최적의 S/W 설계</h4>
+                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#FBBF24;">02</span>
+                                        <h4 class="text-sm font-extrabold leading-snug text-white" data-i18n="tech_card_2">최고의 H/W 설계<br>최적의 S/W 설계</h4>
                                     </div>
                                 </div>
-                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-blue-400 hover:shadow-md transition-all"
-                                    style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 14px rgba(14,165,233,0.06);">
+                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-[#D97706] transition-all"
+                                    style="background:rgba(30,58,138,0.22); border:1px solid rgba(226,232,240,0.16); border-left:3px solid #D97706;">
                                     <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 text-lg"
-                                        style="background:linear-gradient(135deg,#e0f2fe,#dbeafe); color:#0284c7;">
+                                        style="background:rgba(217,119,6,0.16); color:#FBBF24; border:1px solid rgba(217,119,6,0.35);">
                                         <i class="fa-solid fa-earth-americas"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#0284c7;">03</span>
-                                        <h4 class="text-sm font-extrabold leading-snug text-slate-900" data-i18n="tech_card_5">세계 각국 인프라에 맞는<br>현지화 시스템</h4>
+                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#FBBF24;">03</span>
+                                        <h4 class="text-sm font-extrabold leading-snug text-white" data-i18n="tech_card_5">세계 각국 인프라에 맞는<br>현지화 시스템</h4>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- 중앙 밝은 톤 3D 아키텍처 비주얼 -->
+                            <!-- 중앙 3D 아키텍처 비주얼 -->
                             <div class="lg:col-span-6 flex items-center justify-center">
                                 <div class="w-full h-full rounded-2xl overflow-hidden flex items-center justify-center"
-                                    style="background:#f4f9ff; border:1px solid #e0f2fe;">
+                                    style="background:#FFFFFF; border:1px solid rgba(217,119,6,0.4);">
                                     <img src="assets/images/core_tech_light_3d.jpg?v=20261206_ata"
                                         alt="에이티에이기술 4분할 방향전환장치·차량 탑재형 배송 자동화·NBS/CBS 소터·Shuttle AS/RS·WCS 통합 3D 아키텍처 - ATA TECH"
                                         onerror="this.onerror=null; this.src='핵심기술개요_3d.jpg';"
@@ -2727,49 +2733,49 @@
 
                             <!-- 우측 3개 셀 (04, 05, 06) -->
                             <div class="lg:col-span-3 flex flex-col justify-between gap-4">
-                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-blue-400 hover:shadow-md transition-all"
-                                    style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 14px rgba(14,165,233,0.06);">
+                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-[#D97706] transition-all"
+                                    style="background:rgba(30,58,138,0.22); border:1px solid rgba(226,232,240,0.16); border-left:3px solid #D97706;">
                                     <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 text-lg"
-                                        style="background:linear-gradient(135deg,#dbeafe,#e0f2fe); color:#2563eb;">
+                                        style="background:rgba(217,119,6,0.16); color:#FBBF24; border:1px solid rgba(217,119,6,0.35);">
                                         <i class="fa-solid fa-chart-pie"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#2563eb;">04</span>
-                                        <h4 class="text-sm font-extrabold leading-snug text-slate-900" data-i18n="tech_card_6">고객사 투자-효율<br>데이터 분석</h4>
+                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#FBBF24;">04</span>
+                                        <h4 class="text-sm font-extrabold leading-snug text-white" data-i18n="tech_card_6">고객사 투자-효율<br>데이터 분석</h4>
                                     </div>
                                 </div>
-                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-blue-400 hover:shadow-md transition-all"
-                                    style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 14px rgba(14,165,233,0.06);">
+                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-[#D97706] transition-all"
+                                    style="background:rgba(30,58,138,0.22); border:1px solid rgba(226,232,240,0.16); border-left:3px solid #D97706;">
                                     <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 text-lg"
-                                        style="background:linear-gradient(135deg,#dbeafe,#e0f2fe); color:#2563eb;">
+                                        style="background:rgba(217,119,6,0.16); color:#FBBF24; border:1px solid rgba(217,119,6,0.35);">
                                         <i class="fa-solid fa-screwdriver-wrench"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#2563eb;">05</span>
-                                        <h4 class="text-sm font-extrabold leading-snug text-slate-900" data-i18n="tech_card_4">맞춤형 현장설치<br>손쉬운 운영</h4>
+                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#FBBF24;">05</span>
+                                        <h4 class="text-sm font-extrabold leading-snug text-white" data-i18n="tech_card_4">맞춤형 현장설치<br>손쉬운 운영</h4>
                                     </div>
                                 </div>
-                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-blue-400 hover:shadow-md transition-all"
-                                    style="background:#ffffff; border:1px solid #dbeafe; box-shadow:0 4px 14px rgba(14,165,233,0.06);">
+                                <div class="flex-1 flex items-center gap-3.5 p-4 rounded-2xl text-left hover:border-[#D97706] transition-all"
+                                    style="background:rgba(30,58,138,0.22); border:1px solid rgba(226,232,240,0.16); border-left:3px solid #D97706;">
                                     <div class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 text-lg"
-                                        style="background:linear-gradient(135deg,#dbeafe,#e0f2fe); color:#2563eb;">
+                                        style="background:rgba(217,119,6,0.16); color:#FBBF24; border:1px solid rgba(217,119,6,0.35);">
                                         <i class="fa-solid fa-database"></i>
                                     </div>
                                     <div class="min-w-0">
-                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#2563eb;">06</span>
-                                        <h4 class="text-sm font-extrabold leading-snug text-slate-900" data-i18n="tech_card_1">고객사 상황에 부합한<br>데이터 수집 및 적용</h4>
+                                        <span class="text-[11px] font-extrabold tracking-wider block mb-0.5" style="color:#FBBF24;">06</span>
+                                        <h4 class="text-sm font-extrabold leading-snug text-white" data-i18n="tech_card_1">고객사 상황에 부합한<br>데이터 수집 및 적용</h4>
                                     </div>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 하단 바로가기 버튼 바 -->
+                        <!-- 하단 바로가기 버튼 바 (CTA: 딥 버건디 #9F1239 + 골드 라인) -->
                         <div class="mt-6 pt-4 flex items-center justify-end"
-                            style="border-top:1px solid #e2e8f0;">
+                            style="border-top:1px solid rgba(217,119,6,0.3);">
                             <a href="/popup-wheel-diverter"
-                                class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-xs shrink-0 transition-all flex items-center gap-2 shadow-md">
+                                class="px-5 py-2.5 rounded-xl bg-[#9F1239] hover:bg-[#881337] text-white font-bold text-xs shrink-0 transition-all flex items-center gap-2 shadow-md border border-[#D97706]/55">
                                 <span>전문 서브페이지 바로가기</span>
-                                <i class="fa-solid fa-arrow-right"></i>
+                                <i class="fa-solid fa-arrow-right text-[#FDE68A]"></i>
                             </a>
                         </div>
                     </div>
@@ -2891,61 +2897,59 @@
             </section>
 
             <!-- ======================================================== -->
-            <!-- [GEO 2차 고도화] 기술 신뢰도 · 인증 · 글로벌 전시 · 대기업 PoC 실적 -->
-            <!-- 이미지에만 의존하지 않는 검색 가능(Crawlable) 시맨틱 텍스트 섹션 -->
-            <!-- ======================================================== -->
-            <section id="trust-credentials" class="py-16 sm:py-20 bg-[#F8FAFC] border-b border-slate-200/80 text-slate-700">
+            <!-- [GEO 2차 고도화] 기술 신뢰도 · 인증 · 글로벌 전시 · 대기업 PoC 실적 (프리미엄 다크 네이비 + 실버/화이트 + 골드 라인) -->
+            <section id="trust-credentials" class="py-16 sm:py-20 bg-[#0F172A] border-t-2 border-b border-[#D97706]/50 text-[#E2E8F0]">
                 <div class="max-w-7xl mx-auto px-6">
                     <div class="text-center max-w-3xl mx-auto mb-12">
-                        <span class="text-blue-600 font-bold tracking-widest text-xs uppercase block mb-2">
+                        <span class="text-[#FBBF24] font-bold tracking-widest text-xs uppercase block mb-2">
                             VERIFIED CREDENTIALS &amp; TRACK RECORD
                         </span>
-                        <h3 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3">
+                        <h3 class="text-2xl md:text-3xl font-extrabold text-white mb-3">
                             공인 기술 인증 · 특허 · 글로벌 전시 및 대기업 PoC 실증 성과
                         </h3>
-                        <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                        <p class="text-[#CBD5E1] text-sm md:text-base leading-relaxed">
                             주식회사 에이티에이기술(ATA TECH)은 원천 특허와 정부 공인 인증, 글로벌 무대 검증 및 국내 주요 대기업 현장 실증을 통해 B2B 물류 자동화 신뢰성을 입증했습니다.
                         </p>
                     </div>
 
                     <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                        <li class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
-                            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-lg mb-4">
+                        <li class="bg-[#16233E] rounded-2xl p-6 border border-[#E2E8F0]/15 border-t-2 border-t-[#D97706] shadow-lg hover:border-[#D97706] transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-[#D97706]/15 text-[#FBBF24] border border-[#D97706]/40 flex items-center justify-center text-lg mb-4">
                                 <i class="fa-solid fa-file-shield"></i>
                             </div>
-                            <h4 class="text-base font-extrabold text-slate-900 mb-2">핵심 특허 5건 등록 보유</h4>
-                            <p class="text-sm text-slate-600 leading-relaxed">
-                                대표 특허인 <strong>4분할 방향전환장치(특허 제10-2782386호 · 제10-2956028호)</strong>와 <strong>운송 차량 적재물 자동 분류·이송 시스템(특허 제10-2317010호)</strong> 등 총 5건의 물류 자동화 등록 특허를 보유하고 있습니다.
+                            <h4 class="text-base font-extrabold text-white mb-2">핵심 특허 5건 등록 보유</h4>
+                            <p class="text-sm text-[#CBD5E1] leading-relaxed">
+                                대표 특허인 <strong class="text-white">4분할 방향전환장치(특허 제10-2782386호 · 제10-2956028호)</strong>와 <strong class="text-white">운송 차량 적재물 자동 분류·이송 시스템(특허 제10-2317010호)</strong> 등 총 5건의 물류 자동화 등록 특허를 보유하고 있습니다.
                             </p>
                         </li>
 
-                        <li class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
-                            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg mb-4">
+                        <li class="bg-[#16233E] rounded-2xl p-6 border border-[#E2E8F0]/15 border-t-2 border-t-[#D97706] shadow-lg hover:border-[#D97706] transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-[#D97706]/15 text-[#FBBF24] border border-[#D97706]/40 flex items-center justify-center text-lg mb-4">
                                 <i class="fa-solid fa-award"></i>
                             </div>
-                            <h4 class="text-base font-extrabold text-slate-900 mb-2">KAIA 우수기술 · ISO 인증</h4>
-                            <p class="text-sm text-slate-600 leading-relaxed">
-                                <strong>국토교통부 국토교통과학기술진흥원(KAIA) 국토교통 우수기술 인증</strong>을 획득했으며, <strong>ISO 9001(품질경영시스템) · ISO 14001(환경경영시스템)</strong> 국제 인증 및 벤처기업 확인을 완료했습니다.
+                            <h4 class="text-base font-extrabold text-white mb-2">KAIA 우수기술 · ISO 인증</h4>
+                            <p class="text-sm text-[#CBD5E1] leading-relaxed">
+                                <strong class="text-white">국토교통부 국토교통과학기술진흥원(KAIA) 국토교통 우수기술 인증</strong>을 획득했으며, <strong class="text-white">ISO 9001(품질경영시스템) · ISO 14001(환경경영시스템)</strong> 국제 인증 및 벤처기업 확인을 완료했습니다.
                             </p>
                         </li>
 
-                        <li class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
-                            <div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-lg mb-4">
+                        <li class="bg-[#16233E] rounded-2xl p-6 border border-[#E2E8F0]/15 border-t-2 border-t-[#D97706] shadow-lg hover:border-[#D97706] transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-[#D97706]/15 text-[#FBBF24] border border-[#D97706]/40 flex items-center justify-center text-lg mb-4">
                                 <i class="fa-solid fa-globe"></i>
                             </div>
-                            <h4 class="text-base font-extrabold text-slate-900 mb-2">CES 2025 라스베이거스 참가</h4>
-                            <p class="text-sm text-slate-600 leading-relaxed">
-                                미국 라스베이거스 <strong>CES 2025(Eureka Park, K-STARTUP 공동관)</strong>에 공식 참가하여 운송 차량 탑재형 화물 자동 분류 시스템을 글로벌 바이어 및 물류 업계 관계자들에게 성공적으로 시연했습니다.
+                            <h4 class="text-base font-extrabold text-white mb-2">CES 2025 라스베이거스 참가</h4>
+                            <p class="text-sm text-[#CBD5E1] leading-relaxed">
+                                미국 라스베이거스 <strong class="text-white">CES 2025(Eureka Park, K-STARTUP 공동관)</strong>에 공식 참가하여 운송 차량 탑재형 화물 자동 분류 시스템을 글로벌 바이어 및 물류 업계 관계자들에게 성공적으로 시연했습니다.
                             </p>
                         </li>
 
-                        <li class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
-                            <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-lg mb-4">
+                        <li class="bg-[#16233E] rounded-2xl p-6 border border-[#E2E8F0]/15 border-t-2 border-t-[#D97706] shadow-lg hover:border-[#D97706] transition-all">
+                            <div class="w-11 h-11 rounded-xl bg-[#D97706]/15 text-[#FBBF24] border border-[#D97706]/40 flex items-center justify-center text-lg mb-4">
                                 <i class="fa-solid fa-handshake"></i>
                             </div>
-                            <h4 class="text-base font-extrabold text-slate-900 mb-2">대기업 오픈이노베이션 PoC</h4>
-                            <p class="text-sm text-slate-600 leading-relaxed">
-                                <strong>롯데(Lotte), 삼성중공업(Samsung Heavy Industries), 화승케미칼(Hwaseung Chemical)</strong> 등 국내 주요 대기업과 오픈이노베이션 PoC(기술 실증) 프로젝트를 수행하며 현장 적용성을 검증받았습니다.
+                            <h4 class="text-base font-extrabold text-white mb-2">대기업 오픈이노베이션 PoC</h4>
+                            <p class="text-sm text-[#CBD5E1] leading-relaxed">
+                                <strong class="text-white">롯데(Lotte), 삼성중공업(Samsung Heavy Industries), 화승케미칼(Hwaseung Chemical)</strong> 등 국내 주요 대기업과 오픈이노베이션 PoC(기술 실증) 프로젝트를 수행하며 현장 적용성을 검증받았습니다.
                             </p>
                         </li>
                     </ul>
@@ -2955,24 +2959,24 @@
 
         <!-- 메인페이지 솔루션 안내 콤팩트 배너 (11개 전체 항목은 전용 SOLUTION 페이지 view-solutions로 분리) -->
         <section
-            class="py-16 bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white relative overflow-hidden border-t border-b border-slate-800">
+            class="py-16 bg-gradient-to-r from-[#0F172A] via-[#1E3A8A] to-[#0F172A] text-white relative overflow-hidden border-t border-b border-[#D97706]/40">
             <div
-                class="absolute inset-0 opacity-10 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:16px_16px]">
+                class="absolute inset-0 opacity-15 bg-[radial-gradient(#FBBF24_1px,transparent_1px)] [background-size:16px_16px]">
             </div>
             <div
                 class="max-w-7xl mx-auto px-6 relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
                 <div>
-                    <span class="text-cyan-400 font-bold tracking-widest text-xs uppercase block mb-2">Total Logistics
+                    <span class="text-[#FBBF24] font-bold tracking-widest text-xs uppercase block mb-2">Total Logistics
                         Automation</span>
                     <h3 class="text-2xl md:text-3xl font-extrabold text-white mb-3" data-i18n="sol_heading">고객이 원하는 물류
                         솔루션,<br class="hidden sm:inline"> 우리가 제공합니다.</h3>
-                    <p class="text-slate-300 text-sm md:text-base max-w-xl" data-i18n="sol_lead">택배차량 배송 자동화, AGV/AMR,
+                    <p class="text-[#E2E8F0] text-sm md:text-base max-w-xl" data-i18n="sol_lead">택배차량 배송 자동화, AGV/AMR,
                         WCS 통합 관제 등 ATA의 11대 스마트 물류 솔루션을 전용 페이지에서 확인해보세요.</p>
                 </div>
                 <button onclick="navigate('solutions'); return false;"
-                    class="px-8 py-4 bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-bold rounded-xl shadow-lg shadow-blue-500/30 hover:shadow-cyan-500/40 transition-all flex items-center gap-3 shrink-0 text-base group">
+                    class="px-8 py-4 bg-[#9F1239] hover:bg-[#881337] text-white font-bold rounded-xl shadow-lg shadow-[#9F1239]/40 border border-[#D97706]/55 transition-all flex items-center gap-3 shrink-0 text-base group">
                     <span data-i18n="nav_solution">솔루션 전체 둘러보기</span>
-                    <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    <i class="fa-solid fa-arrow-right text-[#FDE68A] group-hover:translate-x-1 transition-transform"></i>
                 </button>
             </div>
         </section>
@@ -4262,7 +4266,7 @@
 
     <!-- FOOTER -->
 
-    <footer class="bg-slate-100/90 text-slate-600 pt-16 pb-28 border-t border-slate-200">
+    <footer class="bg-[#0F172A] text-[#E2E8F0] pt-16 pb-28 border-t border-[#D97706]/40">
 
         <div class="max-w-7xl mx-auto px-6">
 
@@ -4271,13 +4275,13 @@
                 <div class="md:col-span-2">
 
                     <div
-                        class="inline-block mb-6 bg-white px-5 py-3 sm:px-6 sm:py-3.5 rounded-2xl shadow-sm border border-slate-200/90 hover:shadow-md transition-all duration-300">
+                        class="inline-block mb-6 bg-white px-5 py-3 sm:px-6 sm:py-3.5 rounded-2xl shadow-md border border-[#E2E8F0] hover:shadow-lg transition-all duration-300">
                         <img src="Logo - 001.png" alt="ATA Technology"
                             class="h-16 sm:h-20 md:h-24 w-auto object-contain block"
                             onerror="if(!this.dataset.triedEnc){this.dataset.triedEnc='1';this.src='Logo%20-%20001.png';}else if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='Logo - 001.jpg';}else if(!this.dataset.triedJpgEnc){this.dataset.triedJpgEnc='1';this.src='Logo%20-%20001.jpg';}else{this.onerror=null;if(typeof this.removeAttribute==='function')this.removeAttribute('onerror');this.src='Logo - 001.jpg';}">
                     </div>
 
-                    <p class="text-sm text-slate-600 mb-6 leading-relaxed max-w-sm" data-i18n="footer_slogan">고객의 신뢰를
+                    <p class="text-sm text-[#CBD5E1] mb-6 leading-relaxed max-w-sm" data-i18n="footer_slogan">고객의 신뢰를
                         바탕으로 첨단 물류 자동화 솔루션을 제공하며, 대한민국 물류 산업의 미래를 이끌어갑니다.</p>
 
                 </div>
@@ -4286,43 +4290,43 @@
 
                 <div>
 
-                    <h3 class="text-slate-900 font-bold mb-4 uppercase tracking-wider text-sm">Quick Links</h3>
+                    <h3 class="text-[#FBBF24] font-bold mb-4 uppercase tracking-wider text-sm">Quick Links</h3>
 
-                    <ul class="space-y-1 text-sm text-slate-600">
+                    <ul class="space-y-1 text-sm text-[#E2E8F0]">
 
                         <li><a href="javascript:void(0)" onclick="navigate('main', 'about-ceo');"
-                                class="hover:text-blue-600 transition-colors flex items-center text-slate-700 min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-blue-50/80 cursor-pointer"><i
-                                    class="fa-solid fa-angle-right text-xs mr-2 text-blue-600"></i><span
+                                class="hover:text-[#FBBF24] transition-colors flex items-center text-[#E2E8F0] min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-white/10 cursor-pointer"><i
+                                    class="fa-solid fa-angle-right text-xs mr-2 text-[#D97706]"></i><span
                                     data-i18n="nav_about">ABOUT US</span></a></li>
 
                         <li><a href="javascript:void(0)" onclick="navigate('patents');"
-                                class="hover:text-blue-600 transition-colors flex items-center text-slate-700 min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-blue-50/80 cursor-pointer"><i
-                                    class="fa-solid fa-angle-right text-xs mr-2 text-blue-600"></i><span
+                                class="hover:text-[#FBBF24] transition-colors flex items-center text-[#E2E8F0] min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-white/10 cursor-pointer"><i
+                                    class="fa-solid fa-angle-right text-xs mr-2 text-[#D97706]"></i><span
                                     data-i18n="nav_patents">특허 및 인증</span></a></li>
 
                         <li><a href="javascript:void(0)" onclick="navigate('main', 'solution');"
-                                class="hover:text-blue-600 transition-colors flex items-center text-slate-700 min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-blue-50/80 cursor-pointer"><i
-                                    class="fa-solid fa-angle-right text-xs mr-2 text-blue-600"></i><span
+                                class="hover:text-[#FBBF24] transition-colors flex items-center text-[#E2E8F0] min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-white/10 cursor-pointer"><i
+                                    class="fa-solid fa-angle-right text-xs mr-2 text-[#D97706]"></i><span
                                     data-i18n="nav_solution">솔루션 (제품라인업)</span></a></li>
 
                         <li><a href="javascript:void(0)" onclick="navigate('reference');"
-                                class="hover:text-blue-600 transition-colors flex items-center text-slate-700 min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-blue-50/80 cursor-pointer"><i
-                                    class="fa-solid fa-angle-right text-xs mr-2 text-blue-600"></i><span
+                                class="hover:text-[#FBBF24] transition-colors flex items-center text-[#E2E8F0] min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-white/10 cursor-pointer"><i
+                                    class="fa-solid fa-angle-right text-xs mr-2 text-[#D97706]"></i><span
                                     data-i18n="nav_ref">REFERENCE</span></a></li>
 
                         <li><a href="javascript:void(0)" onclick="navigate('xingting-intro');"
-                                class="hover:text-blue-600 transition-colors flex items-center text-slate-700 min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-blue-50/80 cursor-pointer"><i
-                                    class="fa-solid fa-angle-right text-xs mr-2 text-blue-600"></i><span
+                                class="hover:text-[#FBBF24] transition-colors flex items-center text-[#E2E8F0] min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-white/10 cursor-pointer"><i
+                                    class="fa-solid fa-angle-right text-xs mr-2 text-[#D97706]"></i><span
                                     data-i18n="nav_china">중국법인 (제조)</span></a></li>
 
                         <li><a href="javascript:void(0)" onclick="navigate('notice');"
-                                class="hover:text-blue-600 transition-colors flex items-center text-slate-700 min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-blue-50/80 cursor-pointer"><i
-                                    class="fa-solid fa-angle-right text-xs mr-2 text-blue-600"></i><span
+                                class="hover:text-[#FBBF24] transition-colors flex items-center text-[#E2E8F0] min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-white/10 cursor-pointer"><i
+                                    class="fa-solid fa-angle-right text-xs mr-2 text-[#D97706]"></i><span
                                     data-i18n="nav_notice">공지사항</span></a></li>
 
                         <li><a href="javascript:void(0)" onclick="navigate('contact-map');"
-                                class="hover:text-blue-600 transition-colors flex items-center text-slate-700 min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-blue-50/80 cursor-pointer"><i
-                                    class="fa-solid fa-angle-right text-xs mr-2 text-blue-600"></i><span
+                                class="hover:text-[#FBBF24] transition-colors flex items-center text-[#E2E8F0] min-h-[44px] py-2 px-2 -mx-2 rounded-lg active:bg-white/10 cursor-pointer"><i
+                                    class="fa-solid fa-angle-right text-xs mr-2 text-[#D97706]"></i><span
                                     data-i18n="nav_contact">CONTACT</span></a></li>
 
                     </ul>
@@ -4333,21 +4337,21 @@
 
                 <div>
 
-                    <h3 class="text-slate-900 font-bold mb-4 uppercase tracking-wider text-sm">Contact Us</h3>
+                    <h3 class="text-[#FBBF24] font-bold mb-4 uppercase tracking-wider text-sm">Contact Us</h3>
 
-                    <ul class="space-y-3 text-sm text-slate-600">
+                    <ul class="space-y-3 text-sm text-[#E2E8F0]">
 
-                        <li class="text-slate-900 font-semibold" data-i18n="footer_ceo_info">(주)에이티에이기술 <span
-                                class="text-slate-500 font-normal">| 대표 <strong
-                                    class="text-blue-900 font-bold">한윤규</strong></span></li>
+                        <li class="text-white font-semibold" data-i18n="footer_ceo_info">(주)에이티에이기술 <span
+                                class="text-[#E2E8F0] font-normal">| 대표 <strong
+                                    class="text-[#FBBF24] font-bold">한윤규</strong></span></li>
 
-                        <li class="pt-1 text-slate-800">M. <a href="tel:010-8062-1262"
-                                class="hover:text-accent transition-colors">010-8062-1262</a></li>
+                        <li class="pt-1 text-[#E2E8F0]">M. <a href="tel:010-8062-1262"
+                                class="hover:text-[#FBBF24] transition-colors">010-8062-1262</a></li>
 
                         <li>E. <a href="mailto:atatech.ceo@gmail.com"
-                                class="hover:text-accent transition-colors">atatech.ceo@gmail.com</a></li>
+                                class="hover:text-[#FBBF24] transition-colors">atatech.ceo@gmail.com</a></li>
 
-                        <li class="pt-1 leading-relaxed text-xs text-slate-400">경기도 오산시 수목원로 88번길 35<br>현대테라타워CMC 지식산업센터
+                        <li class="pt-1 leading-relaxed text-xs text-[#94A3B8]">경기도 오산시 수목원로 88번길 35<br>현대테라타워CMC 지식산업센터
 
                             B동 1402호</li>
 
@@ -4360,20 +4364,20 @@
 
 
             <div
-                class="border-t border-slate-200 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+                class="border-t border-white/15 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-[#94A3B8]">
 
                 <p data-i18n="footer_copyright">Copyrightsⓒ 주식회사 에이티에이기술. ALL RIGHTS RESERVED.</p>
 
                 <div class="flex items-center space-x-6 mt-4 md:mt-0">
 
                     <a href="#" onclick="alert('서비스 이용약관 준비 중입니다.'); return false;"
-                        class="hover:text-blue-600 transition-colors">이용약관</a>
+                        class="hover:text-[#FBBF24] transition-colors">이용약관</a>
 
                     <a href="#" onclick="alert('개인정보처리방침: 고객님의 정보는 상담 및 문의 목적으로만 안전하게 보관됩니다.'); return false;"
-                        class="text-slate-500 hover:text-blue-600 transition-colors">개인정보처리방침</a>
+                        class="text-[#94A3B8] hover:text-[#FBBF24] transition-colors">개인정보처리방침</a>
 
                     <button onclick="window.scrollTo(0,0)"
-                        class="flex items-center hover:text-blue-600 transition-colors ml-2">
+                        class="flex items-center hover:text-[#FBBF24] transition-colors ml-2">
 
                         상단으로 <i class="fa-solid fa-arrow-up ml-1"></i>
 
